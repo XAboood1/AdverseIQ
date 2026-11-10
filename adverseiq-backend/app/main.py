@@ -1,76 +1,76 @@
-import asyncio
-import logging
-from contextlib import asynccontextmanager
+"""Stateless synthetic-data API; only explicit public routes are registered."""
 
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
-
+from starlette.responses import JSONResponse
 from app.core.config import get_settings
-from app.routers import analyze, analyses, drugs, export, health, profile, pubmed
-from app.services.drug_lookup import drug_lookup
-
-logging.basicConfig(level=logging.INFO)
-logger = logging.getLogger(__name__)
-
-settings = get_settings()
+from app.routers import analyze, drugs, export, health, profile
 
 
-@asynccontextmanager
-async def lifespan(app: FastAPI):
-    # Startup: load all data files (10s timeout to avoid hanging if Supabase is slow)
-    try:
-        await asyncio.wait_for(drug_lookup.load(), timeout=10.0)
-    except asyncio.TimeoutError:
-        logger.warning("drug_lookup.load() timed out — continuing with empty cache")
-    yield
-    # Shutdown: nothing to clean up
+class BodyLimit:
+    def __init__(self, app):
+        self.app = app
+
+    async def __call__(self, scope, receive, send):
+        if scope["type"] != "http":
+            return await self.app(scope, receive, send)
+        messages, count = [], 0
+        if scope["method"] in {"POST", "PUT", "PATCH"}:
+            while True:
+                message = await receive()
+                if message["type"] == "http.disconnect":
+                    return
+                count += len(message.get("body", b""))
+                limit = (
+                    262144
+                    if scope.get("path", "").startswith("/api/export/")
+                    else get_settings().max_body_bytes
+                )
+                if count > limit:
+                    return await JSONResponse(
+                        {"detail": "Request body exceeds the synthetic demo limit"}, 413
+                    )(scope, receive, send)
+                messages.append(message)
+                if not message.get("more_body", False):
+                    break
+
+        async def replay():
+            return messages.pop(0) if messages else await receive()
+
+        await self.app(scope, replay, send)
 
 
 app = FastAPI(
-    title="AdverseIQ API",
-    description="Multi-hypothesis drug interaction reasoning engine",
-    version="1.0.0",
-    lifespan=lifespan,
+    title="AdverseIQ synthetic research prototype",
+    version="2.0.0",
+    description="Evidence-grounded medication-safety explanations for synthetic cases. No clinical validation or prescribing.",
 )
-
-# Build the allowed-origins list.
-# IMPORTANT: Starlette raises a ValueError (and drops CORS headers entirely) when
-# allow_origins contains "*" AND allow_credentials=True — these are incompatible
-# in the CORS spec. When frontend_url is "*" (the default / open-dev setting),
-# we use allow_origin_regex=".*" instead, which achieves the same permissive
-# behavior without the conflict.
-_frontend_env = settings.frontend_url or ""
-_frontend_parts = [p.strip() for p in _frontend_env.split(",") if p.strip()]
-_allow_all = "*" in _frontend_parts
-
-_explicit_origins = [p for p in _frontend_parts if p != "*"]
-if settings.environment.lower() == "development":
-    # Always allow local dev origins to avoid CORS mismatches.
-    _explicit_origins.extend(["http://localhost:3000", "http://127.0.0.1:3000"])
-
-_explicit_origins = sorted(set(_explicit_origins))
-
+app.add_middleware(BodyLimit)
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=_explicit_origins if not _allow_all else [],
-    allow_origin_regex=".*" if _allow_all else None,
-    allow_credentials=True,
-    allow_methods=["*"],
-    allow_headers=["*"],
+    allow_origins=[v.strip() for v in get_settings().frontend_url.split(",")],
+    allow_credentials=False,
+    allow_methods=["GET", "POST"],
+    allow_headers=["Content-Type"],
+    expose_headers=["Content-Disposition"],
 )
-
-# Routers
 app.include_router(health.router)
-app.include_router(drugs.router, prefix="/api")
-app.include_router(analyze.router, prefix="/api")
-app.include_router(profile.router, prefix="/api")
+for router in [drugs.router, analyze.router, profile.router, export.router]:
+    app.include_router(router, prefix="/api")
 
-# New additions from the export/addendum document
-app.include_router(export.router, prefix="/api")
-app.include_router(analyses.router, prefix="/api")
-app.include_router(pubmed.router, prefix="/api")
+
+@app.middleware("http")
+async def privacy_headers(request, call_next):
+    response = await call_next(request)
+    response.headers["Cache-Control"] = "no-store"
+    response.headers["X-Content-Type-Options"] = "nosniff"
+    response.headers["Referrer-Policy"] = "no-referrer"
+    return response
 
 
 @app.get("/")
 async def root():
-    return {"message": "AdverseIQ API is running"}
+    return {
+        "message": "AdverseIQ synthetic research prototype",
+        "schema_version": "2.0",
+    }

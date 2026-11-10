@@ -1,0 +1,2 @@
+# Historical experiment snapshots are immutable evidence, not current source.
+extend-exclude = ["evaluation/runs", ".cache"]

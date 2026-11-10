@@ -1,217 +1,63 @@
-# AdverseIQ — Drug Interaction Reasoning API
+# AdverseIQ backend
 
-A clinical decision-support backend that uses the **K2 Think V2** reasoning model to analyse drug-drug and drug-herb interactions. It goes beyond simple interaction lookups by generating multi-step mechanistic explanations, ranked differential hypotheses, and patient-personalised risk assessments.
+AdverseIQ is a synthetic-data medication-safety research prototype using exactly one LLM: GPT-OSS 120B (`openai/gpt-oss-120b`) via GroqCloud. It supports Rapid Check, Mechanism Trace and Mystery Solver through one evidence-first pipeline. It has no independent clinical validation and must not be used for real patient care.
 
----
+## Setup
 
-## Features
+Use Python 3.13, create a virtual environment, and install `requirements-dev.txt` for local development/evaluation (`requirements.txt` is the smaller deployment dependency set). Copy `.env.example` to `.env`, set the server-side `GROQ_API_KEY`, and set explicit frontend origins. Settings always load the backend `.env`, regardless of the current directory. Never put secrets in frontend environment variables.
 
-### Three Analysis Strategies
+From this directory:
 
-| Strategy | Endpoint | Description |
-|---|---|---|
-| **Rapid Check** | `POST /api/analyze` (`strategy: "rapid"`) | Single-pass interaction check with urgency, confidence, and a one-step causal mechanism |
-| **Mechanism Trace** | `POST /api/analyze` (`strategy: "mechanism"`) | Step-by-step pharmacokinetic/pharmacodynamic causal chain (typically 4–6 steps) with per-step evidence citations |
-| **Mystery Solver** | `POST /api/analyze` (`strategy: "hypothesis"`) | Generates 8–11 ranked differential hypotheses, a reasoning tree, and literature-backed confidence scoring |
-
-### Streaming
-- `POST /api/analyze/stream` — Server-Sent Events (SSE) stream for Mystery Solver; yields live reasoning tokens, stage progress, and a final JSON result
-
-### Patient Context Modifiers
-All three strategies accept a `patientContext` object and adjust analysis accordingly:
-
-| Field | Clinical Impact |
-|---|---|
-| `age` | Elderly (≥65): reduced CYP450/renal clearance (Klotz 2009); Pediatric: weight-based dosing adjustments |
-| `sex` | Female: CYP3A4 activity ~20% higher (Walsky 2004); QTc prolongation risk elevated |
-| `renalImpairment` | `mild/moderate/severe` — flags narrow therapeutic index renally-cleared drugs (digoxin, lithium, metformin, vancomycin, dabigatran, gabapentin) against KDIGO 2012 |
-| `hepaticImpairment` | `mild/moderate/severe` — flags narrow TI hepatically-metabolised drugs (warfarin, phenytoin, tacrolimus, fentanyl) against Child-Pugh/Verbeeck 2008 |
-| `pregnant` | Checks against 20+ teratogenic/fetotoxic drugs; serotonergic drugs escalate urgency immediately (FDA 2011); follows Briggs 12th Ed / FDA PLLR / ACOG |
-
-### Rule-Based Urgency Escalation
-A two-stage urgency assessor runs independently of K2 and never de-escalates:
-
-- **Pattern check** — serotonin syndrome drugs, anticoagulant + NSAID, QT-prolonging pairs, nephrotoxic combinations, narrow TI drugs
-- **Patient escalation** — pregnancy + teratogen → **emergent**; severe renal/hepatic + narrow TI → escalate; female + ≥2 QT drugs → urgent; elderly + ≥3 meds → urgent
-
-### Drug & Herb Lookup
-- Supabase-backed interaction database (drugs + herbs)
-- Herb detection with `isHerb` flag (St. John's Wort, ginkgo, valerian, etc.)
-- Drug name normalisation (brand → generic)
-- `GET /api/drugs/search?q=` — typeahead search
-
-### PubMed Integration
-- Mystery Solver fetches the top 5 relevant PubMed abstract snippets per query and injects them into the K2 prompt as literature evidence
-
-### Exports
-- `POST /api/export/pdf` — generates a formatted clinical PDF report (fpdf2, no GTK/system deps)
-- `POST /api/export/json` — returns a structured JSON envelope with metadata and `analysis_id`
-
-### Analysis Persistence
-- `POST /api/analyses` — saves a result to Supabase
-- `GET /api/analyses/{id}` — retrieves a saved result by UUID (for audit trail and PDF regeneration)
-
-### Demo Cases
-Three pre-cached demo cases served instantly without K2 calls:
-- `GET /api/cases/warfarin` — warfarin + fluconazole (CYP2C9 inhibition)
-- `GET /api/cases/stjohnswort` — metformin + St. John's Wort (hyperglycaemia)
-- `GET /api/cases/serotonin` — tramadol + sertraline (serotonin syndrome)
-
----
-
-## Tech Stack
-
-| Layer | Technology |
-|---|---|
-| Framework | FastAPI + uvicorn |
-| AI Model | K2 Think V2 via OpenAI-compatible API |
-| Database | Supabase (via async HTTP — no direct Postgres) |
-| PDF | fpdf2 |
-| Settings | pydantic-settings |
-| JSON repair | json-repair (handles malformed K2 output) |
-
----
-
-## Installation
-
-### Prerequisites
-- Python 3.11+
-- A [Supabase](https://supabase.com) project with `drugs`, `herbs`, `interactions`, and `analyses` tables
-- A K2 API key from [k2think.ai](https://k2think.ai)
-
-### 1. Clone & create a virtual environment
-
-```bash
-git clone <your-repo-url>
-cd adverseiq-backend
-
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
+```powershell
+..\.venv\Scripts\python.exe -m pip install -r requirements-dev.txt
+..\.venv\Scripts\python.exe scripts/dev_server.py
+..\.venv\Scripts\python.exe -m pytest tests -q
+..\.venv\Scripts\python.exe scripts/build_illustrations.py
+..\.venv\Scripts\python.exe scripts/smoke_live.py
 ```
 
-### 2. Install dependencies
+Missing provider credentials or a disabled kill switch produce an explicit unavailable result while deterministic safety findings remain visible. Health checks do not spend inference tokens.
 
-```bash
-pip install -r requirements.txt
-```
+## Version 2 API
 
-### 3. Configure environment variables
+- `GET /health`: local readiness, configured provider/model and corpus version; no upstream model call.
+- `GET /api/drugs/search?q=`: autocomplete from the local snapshot.
+- `POST /api/analyze`: typed synthetic request and one structured result.
+- `POST /api/analyze/stream`: the same service, with `stage`, `safety`, `result`, `error` events. There are no model-token or chain-of-thought events.
+- `GET /api/cases/warfarin`, `/stjohnswort`, `/serotonin`: explicitly labelled teaching illustrations; optional `?strategy=rapid|mechanism|hypothesis` selects the mode. Never a live-analysis fallback.
+- `POST /api/export/pdf` and `/json`: validated v2 input/result envelope with recomputed safety and evidence labels.
+- Profile-analysis routes return 410. Saved-case routes are not registered. No Supabase configuration is required or used.
 
-Create a `.env` file in `adverseiq-backend/`:
+Every request must contain `syntheticAcknowledged: true`, 2-10 medications and one of `rapid`, `mechanism`, `hypothesis`. Symptoms are optional for Rapid Check (0-10) and required for the causal workflows (1-10). See `/docs` for the exact schema. Optional medication dates, symptom onset, lab measurements and structured present/absent/unknown findings are supported. Old renal/hepatic booleans map to `present_unspecified` or `none`; the adapter never infers severity. Unknown fields are rejected.
 
-```env
-K2_API_KEY=your_k2_api_key
-K2_BASE_URL=https://api.k2think.ai/v1
-K2_MODEL=MBZUAI-IFM/K2-Think-v2
+A request example is available in `app/data/teaching_cases.json`. Every result includes `schema_version: "2.0"`, the exact validated input snapshot, deterministic `interactions`, evidence, missing information, deterministic urgency, model concerns, and execution/configuration provenance. Mode-specific fields are `interaction_context` for Rapid Check, ordered `mechanism_chains` for Mechanism Trace, and ranked `hypotheses` with `tree_nodes`/`tree_edges` for Mystery Solver. Other mode outputs stay empty. Detailed modes include a `timeline` built only from recorded dates. Numeric diagnostic confidence and automated medicine/dose changes are absent.
 
-SUPABASE_URL=https://your-project.supabase.co
-SUPABASE_SERVICE_ROLE_KEY=your_service_role_key
+The Groq response uses a separate strict schema for each workflow, normalized internally for the common source verifier. Rapid Check gives brief interaction context, Mechanism Trace explains 2-6 ordered steps per relevant chain without ranking diagnoses, and Mystery Solver compares competing drug/non-drug explanations. Assessable Mystery Solver results require at least two explanations; insufficient evidence permits abstention. All modes receive every submitted medication, symptom and context field in one generation.
 
-FRONTEND_URL=http://localhost:3000
-```
+Stage events carry a backend timestamp, activity identifier, message and status (`running`, `complete`, `error`; the client also accepts `skipped`). They report actual normalization, safety checks, pair counts, bounded retrieval progress, mode-specific generation, verification and final delivery. Provider/verification failures mark the relevant activity as interrupted and still deliver an explicit unavailable result with deterministic safety findings. These events add no model calls or artificial delays and do not expose private reasoning.
 
-### 4. Run the server
+## Evidence and safety
 
-```bash
-uvicorn app.main:app --reload
-```
+Only `app/data/curated_corpus.json` supplies documented drug relations. A matching relation is rendered using its canonical source-checked text rather than a generated paraphrase. A resolving source alone does not establish semantic claim support. Other prose is visibly labelled as unaudited; the verifier does not claim to prove arbitrary clinical statements.
 
-API will be available at `http://localhost:8000`.  
-Interactive docs at `http://localhost:8000/docs`.
+Corpus `2026-11-10.1` contains 42 curated relations and 17 sources. Relation-level section locators, supporting summaries, severity context and AI-assisted review metadata are included. Twelve DailyMed SPL versions are pinned with XML hashes; historical corpus snapshots are retained in `app/data/corpus_versions`. See the root `RESEARCH_REVIEW_2026-11-10.md` for the coverage table and limits. The model prompt receives only compact relation fields, keeping audit metadata out of the prompt token budget.
 
-### 5. Run tests
+Unresolved medication identities now prevent pharmacological model generation and return an explicit unavailable/insufficient assessment while preserving known pair matches and deterministic safety warnings. Specified generated reassurance patterns that contradict a configured serious warning are rejected; this does not claim general semantic clinical verification.
 
-```bash
-# Full integration test suite (requires server running)
-python scripts/test_all.py
+PubMed XML is parsed by each article's actual PMID. Versioned caches contain public evidence only, keyed by the complete query, parser version and result limit. Old plain-text caches are not used. Queries contain drug names, never case narratives. Retrieval is bounded to two pairs for Mechanism Trace and three for Mystery Solver; all pairs are inspected against the local corpus. Prompt excerpts are bounded and truncation is explicit. Full retrieved records remain in outputs and frozen snapshots.
 
-# Patient context / urgency escalation unit tests (no server needed)
-python scripts/test_patient_context.py
-```
+Safety uses explicit observations rather than substring matching in free text. Missing signs stay unknown. Hunter patterns require the actual combinations and serotonergic exposure. No demographic-only escalation exists. No triggered rule is not evidence that a patient is safe. This limited rule set has no independent clinical validation.
 
----
+## Evaluation
 
-## API Reference
+See `evaluation/README.md`. Six separate development cases precede a frozen 40-case set. The baseline is an internal local lookup, not a commercial interaction product. Reference answers are stored outside inference payloads. Final requests consume frozen evidence and require unchanged code/configuration fingerprints. Raw results, all attempts/failures, audit worksheets, exact denominators and measured figures are saved locally. Source audits may remain pending and must never be counted as verified results.
 
-### Health
-```
-GET /health
-```
+## Public release configuration
 
-### Drug Search
-```
-GET /api/drugs/search?q={query}
-```
+Render uses one worker, explicit HTTPS CORS origins, no access log, no server-side case storage and `LIVE_ANALYSIS_ENABLED=false` until the release checks are complete. Netlify continues to build the static frontend. Application rate/concurrency limits are process-local and reset on restart; the actual peer address is used, not untrusted forwarding headers. Deploy behind infrastructure-level abuse protection and provider spend limits before inviting public traffic. The limits are not durable billing controls.
 
-### Analyze
-```
-POST /api/analyze
-Content-Type: application/json
+The API limits analysis bodies to 64 KiB and exports to 256 KiB. The browser holds current inputs/results only in memory. Requests/results are not persisted by the app. Operational in-memory rate counters retain hashed peer IDs and timestamps only. Public literature caches contain no case narratives. Evaluation artifacts intentionally retain synthetic inputs/results locally and are Git-ignored. App code does not log case bodies, provider response bodies or secrets; hosting/provider logging must also be checked.
 
-{
-  "medications": [
-    { "displayName": "warfarin" },
-    { "displayName": "fluconazole" }
-  ],
-  "symptoms": [
-    { "description": "bruising", "severity": "moderate" }
-  ],
-  "strategy": "rapid" | "mechanism" | "hypothesis",
-  "patientContext": {
-    "age": 72,
-    "sex": "female",
-    "renalImpairment": "moderate",
-    "hepaticImpairment": "none",
-    "pregnant": false
-  }
-}
-```
+Previously tracked credentials must be revoked/rotated in their respective provider consoles. Removing `.env` from Git tracking does not remove historical secrets. This change does not rewrite history, delete existing database records or claim rotation has occurred.
 
-### Stream (Mystery Solver only)
-```
-POST /api/analyze/stream
-```
-Returns SSE events: `stage`, `thinking`, `result`, `error`
-
-### Demo Cases
-```
-GET /api/cases/warfarin
-GET /api/cases/stjohnswort
-GET /api/cases/serotonin
-```
-
-### Export
-```
-POST /api/export/pdf
-POST /api/export/json
-```
-
-### Persistence
-```
-POST /api/analyses
-GET  /api/analyses/{analysis_id}
-```
-
----
-
-## Deployment (Render)
-
-The `render.yaml` is pre-configured. Set these secret environment variables in the Render dashboard:
-
-| Variable | Description |
-|---|---|
-| `K2_API_KEY` | Your K2 API key |
-| `SUPABASE_URL` | Your Supabase project URL |
-| `SUPABASE_SERVICE_ROLE_KEY` | Supabase service role key |
-| `FRONTEND_URL` | Your deployed frontend URL (for CORS) |
-
-`K2_BASE_URL` is already set in `render.yaml`.
-
----
-
-## Disclaimer
-
-AdverseIQ is clinical decision **support** only. It is not a substitute for professional medical judgment. All outputs should be confirmed clinically before acting.
+Review Groq organization Data Controls and jurisdiction before launch. Do not claim zero retention unless the actual setting is confirmed: https://console.groq.com/docs/your-data . No real identifiable patient information is permitted, even if a provider control is enabled.

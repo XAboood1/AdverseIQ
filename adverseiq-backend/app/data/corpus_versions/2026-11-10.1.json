@@ -1,0 +1,1581 @@
+{
+  "version": "2026-11-10.1",
+  "review_status": "AI-assisted primary-source audit; not independently clinically reviewed",
+  "sources": [
+    {
+      "id": "SRC-FLUCONAZOLE",
+      "title": "Fluconazole prescribing information Drug Interactions",
+      "year": "label version accessed 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5",
+      "source": "label",
+      "passage": "Source summary: fluconazole can increase warfarin effects, phenytoin and ciclosporin exposure, and statin muscle toxicity; sulfonylurea coadministration can cause hypoglycaemia.",
+      "retrieved_at": "2026-11-09",
+      "version": "SPL-88d9904c-0c21-4188-95e2-6479bdf359df-v5-20230101-sha256:76977597cafab63e",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SJW",
+      "title": "St Johns Wort information sheet for health care professionals",
+      "year": "accessed 2026",
+      "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/st-johns-wort-information-sheet-health-care-professionals",
+      "source": "regulator",
+      "passage": "Source summary: St Johns wort induces drug metabolism and transport; reported interactions include reduced ciclosporin, tacrolimus, warfarin, digoxin and contraceptive effects.",
+      "retrieved_at": "2026-11-09",
+      "version": "tga-accessed-2026-11-09",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-TRAMADOL",
+      "title": "Tramadol prescribing information Serotonin Syndrome Risk",
+      "year": "accessed 2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1",
+      "source": "label",
+      "passage": "Source summary: tramadol with serotonergic medicines, including SSRIs such as sertraline, can cause serotonin toxicity; the interaction alone is not a diagnosis.",
+      "retrieved_at": "2026-11-09",
+      "version": "SPL-54d74939-301b-e603-e063-6394a90a3b03-v1-20260622-sha256:076a488b9b341719",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-HUNTER",
+      "title": "The Hunter Serotonin Toxicity Criteria Dunkley et al",
+      "year": "2003",
+      "url": "https://doi.org/10.1093/qjmed/hcg109",
+      "source": "literature",
+      "passage": "Source summary: Hunter decision rules use specific clonus, agitation, sweating, tremor, hyperreflexia and hypertonia with temperature combinations; a symptom count is inadequate.",
+      "retrieved_at": "2026-11-09",
+      "version": "doi-10.1093-qjmed-hcg109",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-BLEEDING",
+      "title": "NHS Anticoagulant medicines Side effects",
+      "year": "accessed 2026",
+      "url": "https://www.nhs.uk/medicines/anticoagulants/side-effects/",
+      "source": "guideline",
+      "passage": "Source summary: severe, recurrent or unstoppable bleeding requires immediate medical attention; bleeding symptoms warrant assessment.",
+      "retrieved_at": "2026-11-09",
+      "version": "accessed-2026-11-09",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-CHEST",
+      "title": "NHS Chest pain",
+      "year": "accessed 2026",
+      "url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "source": "guideline",
+      "passage": "Source summary: persistent sudden chest pain or chest pain with concerning associated symptoms requires immediate medical help.",
+      "retrieved_at": "2026-11-09",
+      "version": "accessed-2026-11-09",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SEIZURE",
+      "title": "NHS What to do if someone has a seizure",
+      "year": "accessed 2026",
+      "url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+      "source": "guideline",
+      "passage": "Source summary: first, prolonged or repeated seizures, failure to recover or breathing difficulty require emergency help.",
+      "retrieved_at": "2026-11-09",
+      "version": "accessed-2026-11-09",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-WARFARIN-PI",
+      "title": "COUMADIN (warfarin sodium) prescribing information",
+      "year": "2012",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d&version=4",
+      "source": "label",
+      "passage": "Source summary: amiodarone and cotrimoxazole inhibit warfarin metabolism; aspirin, ibuprofen and sertraline can add bleeding risk.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-91fa852c-b43d-4a55-983b-74aa6827125d-v4-20121115-sha256:ac3324fdb5afdb74",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-APIXABAN-PI",
+      "title": "ELIQUIS (apixaban) prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e&version=2",
+      "source": "label",
+      "passage": "Source summary: combined strong CYP3A4/P-gp inhibitors raise apixaban exposure; rifampin and St John's wort reduce exposure. Label advice depends on dose and population.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e-v2-20260911-sha256:974fe89b9bbd4981",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-RIVAROXABAN-PI",
+      "title": "XARELTO (rivaroxaban) prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b&version=28",
+      "source": "label",
+      "passage": "Source summary: ketoconazole can raise rivaroxaban exposure; rifampin and St John's wort can reduce exposure. These combinations have label avoidance language.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-d0e105f6-28f3-45ee-83bd-7d458835242b-v28-20260812-sha256:e95b56a54af6be97",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SIMVASTATIN-PI",
+      "title": "Simvastatin prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d053fee4-b797-4a82-8865-0b4d08b14990&version=8",
+      "source": "label",
+      "passage": "Source summary: clarithromycin increases simvastatin exposure and muscle-toxicity risk; amiodarone and verapamil also increase myopathy risk, with dose-dependent label restrictions.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-d053fee4-b797-4a82-8865-0b4d08b14990-v8-20260819-sha256:efff1743ddefddb3",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SERTRALINE-PI",
+      "title": "Sertraline HCl prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6d0f35c-f4f4-456d-b8d9-d56297261ad6&version=5",
+      "source": "label",
+      "passage": "Source summary: linezolid and sertraline have a contraindicated serotonergic interaction; St John's wort also adds serotonergic toxicity risk.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-a6d0f35c-f4f4-456d-b8d9-d56297261ad6-v5-20261030-sha256:76f5c9b85d2a28e2",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SPIRONOLACTONE-PI",
+      "title": "ALDACTONE (spironolactone) prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc&version=25",
+      "source": "label",
+      "passage": "Source summary: ACE inhibitors, trimethoprim and potassium supplements can add severe hyperkalaemia risk; spironolactone can reduce lithium clearance.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-0fed2822-3a03-4b64-9857-c682fcd462bc-v25-20251128-sha256:10f13b953da48589",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-TACROLIMUS-PI",
+      "title": "Tacrolimus capsules prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651bd506-96b0-43e5-a4dd-db03bf9154c9&version=3",
+      "source": "label",
+      "passage": "Source summary: rifampin lowers tacrolimus concentrations; clarithromycin, cannabidiol and grapefruit can increase exposure. Formulation, concentration and timing matter.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-651bd506-96b0-43e5-a4dd-db03bf9154c9-v3-20261010-sha256:a1fbf0141b735026",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-LITHIUM-PI",
+      "title": "Lithium carbonate prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b81eabc-5c5a-4b63-88d4-3f13b45a683e&version=1",
+      "source": "label",
+      "passage": "Source summary: ibuprofen can reduce lithium renal clearance; lisinopril can increase steady-state lithium concentrations. Measurements and renal context are needed.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-2b81eabc-5c5a-4b63-88d4-3f13b45a683e-v1-20210624-sha256:1b29b14026d1a5c8",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-SILDENAFIL-PI",
+      "title": "VIAGRA (sildenafil) prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e&version=6",
+      "source": "label",
+      "passage": "Source summary: sildenafil potentiates nitrate-related hypotension; concomitant organic nitrate exposure is contraindicated.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e-v6-20231117-sha256:ce1c4b34bd3137d7",
+      "identity_status": "curated"
+    },
+    {
+      "id": "SRC-DIGOXIN-PI",
+      "title": "Digoxin tablets prescribing information",
+      "year": "2026",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e104c3c5-e4b8-7dbd-e053-2995a90ae339&version=5",
+      "source": "label",
+      "passage": "Source summary: digoxin is a P-gp substrate; amiodarone and verapamil can increase digoxin concentrations. Drug levels and clinical context require assessment.",
+      "retrieved_at": "2026-11-10",
+      "version": "SPL-e104c3c5-e4b8-7dbd-e053-2995a90ae339-v5-20261104-sha256:1f34403eb6e0d28a",
+      "identity_status": "curated"
+    }
+  ],
+  "relations": [
+    {
+      "id": "REL-WARFARIN-FLUCONAZOLE",
+      "drugs": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "severity": "major",
+      "pathway": "CYP2C9 inhibition",
+      "text": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole can increase warfarin-associated anticoagulation and bleeding.",
+      "source_locator": "Drug interactions, coumarin anticoagulants",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SJW-CICLOSPORIN",
+      "drugs": [
+        "st. john's wort",
+        "ciclosporin"
+      ],
+      "severity": "major",
+      "pathway": "enzyme and transporter induction",
+      "text": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+      "evidence_ids": [
+        "SRC-SJW"
+      ],
+      "supporting_passage": "St John's wort can lower ciclosporin exposure through induction.",
+      "source_locator": "TGA interaction table, cyclosporin/tacrolimus; mechanism discussion",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SERTRALINE-TRAMADOL",
+      "drugs": [
+        "sertraline",
+        "tramadol"
+      ],
+      "severity": "major",
+      "pathway": "additive serotonergic effects",
+      "text": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+      "evidence_ids": [
+        "SRC-TRAMADOL"
+      ],
+      "supporting_passage": "Tramadol with serotonergic medicines increases serotonin-toxicity risk.",
+      "source_locator": "Warnings and drug interactions, serotonergic medicines/SSRIs",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "serotonergic",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SJW-TACROLIMUS",
+      "drugs": [
+        "st. john's wort",
+        "tacrolimus"
+      ],
+      "severity": "major",
+      "pathway": "enzyme and transporter induction",
+      "text": "St Johns wort can reduce tacrolimus blood levels and immunosuppressive effect.",
+      "evidence_ids": [
+        "SRC-SJW"
+      ],
+      "supporting_passage": "St John's wort can reduce tacrolimus levels and immunosuppression.",
+      "source_locator": "TGA interaction table, cyclosporin/tacrolimus",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SJW-WARFARIN",
+      "drugs": [
+        "st. john's wort",
+        "warfarin"
+      ],
+      "severity": "major",
+      "pathway": "enzyme induction",
+      "text": "St Johns wort can reduce warfarin anticoagulant effect; stopping the supplement can change exposure. An INR cannot be inferred from symptoms.",
+      "evidence_ids": [
+        "SRC-SJW"
+      ],
+      "supporting_passage": "St John's wort may reduce warfarin anticoagulant effect.",
+      "source_locator": "TGA interaction table, warfarin",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SJW-DIGOXIN",
+      "drugs": [
+        "st. john's wort",
+        "digoxin"
+      ],
+      "severity": "major",
+      "pathway": "transporter induction",
+      "text": "St Johns wort can reduce digoxin blood levels and therapeutic effect.",
+      "evidence_ids": [
+        "SRC-SJW"
+      ],
+      "supporting_passage": "St John's wort may reduce digoxin levels and effect.",
+      "source_locator": "TGA interaction table, digoxin",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-PHENYTOIN",
+      "drugs": [
+        "fluconazole",
+        "phenytoin"
+      ],
+      "severity": "major",
+      "pathway": "reduced metabolic clearance",
+      "text": "Fluconazole can increase phenytoin exposure. Compatible symptoms need clinical assessment and drug-level interpretation.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole increases phenytoin exposure.",
+      "source_locator": "Drug interactions, phenytoin",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "other_established",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-CICLOSPORIN",
+      "drugs": [
+        "fluconazole",
+        "ciclosporin"
+      ],
+      "severity": "major",
+      "pathway": "reduced metabolic clearance",
+      "text": "Fluconazole can increase ciclosporin exposure. Kidney function and drug concentrations require professional interpretation.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole increases ciclosporin exposure.",
+      "source_locator": "Drug interactions, cyclosporine",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "immunosuppressants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-SIMVASTATIN",
+      "drugs": [
+        "fluconazole",
+        "simvastatin"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A4 inhibition",
+      "text": "Fluconazole with simvastatin can increase risk of myopathy and rhabdomyolysis; muscle symptoms alone do not establish that diagnosis.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole with simvastatin increases muscle-toxicity risk.",
+      "source_locator": "Drug interactions, HMG-CoA reductase inhibitors",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "other_established",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-ATORVASTATIN",
+      "drugs": [
+        "fluconazole",
+        "atorvastatin"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A4 inhibition",
+      "text": "Fluconazole with atorvastatin can increase risk of myopathy and rhabdomyolysis; confirmatory clinical assessment is needed.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole with atorvastatin increases muscle-toxicity risk.",
+      "source_locator": "Drug interactions, HMG-CoA reductase inhibitors",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "other_established",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-GLIPIZIDE",
+      "drugs": [
+        "fluconazole",
+        "glipizide"
+      ],
+      "severity": "major",
+      "pathway": "reduced sulfonylurea metabolism",
+      "text": "Fluconazole can increase glipizide exposure and hypoglycaemia risk. Glucose findings must be measured rather than inferred.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole can increase glipizide exposure and hypoglycaemia risk.",
+      "source_locator": "Drug interactions, sulfonylureas",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "other_established",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-GLYBURIDE",
+      "drugs": [
+        "fluconazole",
+        "glyburide"
+      ],
+      "severity": "major",
+      "pathway": "reduced sulfonylurea metabolism",
+      "text": "Fluconazole can increase glyburide exposure and hypoglycaemia risk. Symptoms are not a substitute for a glucose measurement.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Fluconazole can increase glyburide exposure and hypoglycaemia risk.",
+      "source_locator": "Drug interactions, sulfonylureas",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "other_established",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-FLUCONAZOLE-TACROLIMUS",
+      "drugs": [
+        "fluconazole",
+        "tacrolimus"
+      ],
+      "severity": "major",
+      "pathway": "intestinal CYP3A4 inhibition",
+      "text": "Fluconazole can increase orally administered tacrolimus exposure, with potential kidney toxicity. Route matters: the label distinguishes intravenous tacrolimus. Exposure requires measurement.",
+      "evidence_ids": [
+        "SRC-FLUCONAZOLE"
+      ],
+      "supporting_passage": "Oral tacrolimus exposure increases; the label distinguishes intravenous use.",
+      "source_locator": "Drug interactions, tacrolimus",
+      "severity_context": "Potential clinically important interaction; actual severity depends on dose, route, findings and measurements.",
+      "category": "immunosuppressants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-WARFARIN-AMIODARONE",
+      "drugs": [
+        "warfarin",
+        "amiodarone"
+      ],
+      "severity": "major",
+      "pathway": "CYP2C9 inhibition",
+      "text": "Amiodarone can inhibit warfarin metabolism and increase anticoagulant effect and bleeding risk.",
+      "evidence_ids": [
+        "SRC-WARFARIN-PI"
+      ],
+      "severity_context": "Potential major bleeding; INR and exposure timing matter.",
+      "source_locator": "7.1 Table 2, CYP2C9 inhibitors",
+      "supporting_passage": "Amiodarone is listed as a CYP2C9 inhibitor.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-WARFARIN-TRIMETHOPRIM-SULFAMETHOXAZOLE",
+      "drugs": [
+        "warfarin",
+        "trimethoprim-sulfamethoxazole"
+      ],
+      "severity": "major",
+      "pathway": "CYP2C9 inhibition",
+      "text": "Cotrimoxazole can inhibit warfarin metabolism and increase anticoagulant effect and bleeding risk.",
+      "evidence_ids": [
+        "SRC-WARFARIN-PI"
+      ],
+      "severity_context": "Potential major bleeding; measured INR is required.",
+      "source_locator": "7.1 Table 2, CYP2C9 inhibitors",
+      "supporting_passage": "Cotrimoxazole is listed among CYP2C9 inhibitors.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-WARFARIN-ASPIRIN",
+      "drugs": [
+        "warfarin",
+        "aspirin"
+      ],
+      "severity": "major",
+      "pathway": "additive impairment of haemostasis",
+      "text": "Aspirin with warfarin can increase bleeding risk through combined effects on haemostasis.",
+      "evidence_ids": [
+        "SRC-WARFARIN-PI"
+      ],
+      "severity_context": "Bleeding risk varies with indication and exposure.",
+      "source_locator": "7.2 Table 3, antiplatelet agents",
+      "supporting_passage": "Aspirin is listed among bleeding-risk combinations.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-WARFARIN-IBUPROFEN",
+      "drugs": [
+        "warfarin",
+        "ibuprofen"
+      ],
+      "severity": "major",
+      "pathway": "NSAID-associated additive bleeding risk",
+      "text": "Ibuprofen with warfarin can increase bleeding risk; symptoms do not establish an INR.",
+      "evidence_ids": [
+        "SRC-WARFARIN-PI"
+      ],
+      "severity_context": "Potential gastrointestinal and other bleeding.",
+      "source_locator": "7.2 Table 3, NSAIDs",
+      "supporting_passage": "Ibuprofen is listed among bleeding-risk combinations.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-WARFARIN-SERTRALINE",
+      "drugs": [
+        "warfarin",
+        "sertraline"
+      ],
+      "severity": "major",
+      "pathway": "additive impairment of haemostasis",
+      "text": "Sertraline with warfarin can increase bleeding risk; the interaction does not establish a measured INR change.",
+      "evidence_ids": [
+        "SRC-WARFARIN-PI"
+      ],
+      "severity_context": "Bleeding risk requires professional assessment.",
+      "source_locator": "7.2 Table 3, serotonin reuptake inhibitors",
+      "supporting_passage": "Sertraline is listed among bleeding-risk combinations.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-APIXABAN-KETOCONAZOLE",
+      "drugs": [
+        "apixaban",
+        "ketoconazole"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A4 and P-gp inhibition",
+      "text": "Ketoconazole can increase apixaban exposure through combined CYP3A4 and P-gp inhibition, increasing bleeding risk.",
+      "evidence_ids": [
+        "SRC-APIXABAN-PI"
+      ],
+      "severity_context": "Dose- and population-dependent label restrictions; no automatic dose advice.",
+      "source_locator": "7.1",
+      "supporting_passage": "Ketoconazole is a named combined strong inhibitor.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-APIXABAN-RIFAMPIN",
+      "drugs": [
+        "apixaban",
+        "rifampin"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A4 and P-gp induction",
+      "text": "Rifampin can reduce apixaban exposure, potentially reducing anticoagulant protection.",
+      "evidence_ids": [
+        "SRC-APIXABAN-PI"
+      ],
+      "severity_context": "Label avoidance language; possible thromboembolic risk.",
+      "source_locator": "7.2",
+      "supporting_passage": "Rifampin is a named combined strong inducer.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-APIXABAN-STJOHNS-WORT",
+      "drugs": [
+        "apixaban",
+        "st. john's wort"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A4 and P-gp induction",
+      "text": "St John's wort can reduce apixaban exposure, potentially reducing anticoagulant protection.",
+      "evidence_ids": [
+        "SRC-APIXABAN-PI"
+      ],
+      "severity_context": "Label avoidance language; supplement formulations vary.",
+      "source_locator": "7.2",
+      "supporting_passage": "St John's wort is a named inducer.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-RIVAROXABAN-KETOCONAZOLE",
+      "drugs": [
+        "rivaroxaban",
+        "ketoconazole"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A and P-gp inhibition",
+      "text": "Ketoconazole can increase rivaroxaban exposure and bleeding risk through combined CYP3A and P-gp inhibition.",
+      "evidence_ids": [
+        "SRC-RIVAROXABAN-PI"
+      ],
+      "severity_context": "Label avoidance language for this combination.",
+      "source_locator": "7.1; 7.2",
+      "supporting_passage": "Ketoconazole is a named combined strong inhibitor.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-RIVAROXABAN-RIFAMPIN",
+      "drugs": [
+        "rivaroxaban",
+        "rifampin"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A and P-gp induction",
+      "text": "Rifampin can reduce rivaroxaban exposure and increase risk of reduced anticoagulant protection.",
+      "evidence_ids": [
+        "SRC-RIVAROXABAN-PI"
+      ],
+      "severity_context": "Label avoidance language; thromboembolic risk.",
+      "source_locator": "7.1; 7.3",
+      "supporting_passage": "Rifampin is a named combined strong inducer.",
+      "category": "anticoagulants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-RIVAROXABAN-STJOHNS-WORT",
+      "drugs": [
+        "rivaroxaban",
+        "st. john's wort"
+      ],
+      "severity": "major",
+      "pathway": "combined CYP3A and P-gp induction",
+      "text": "St John's wort can reduce rivaroxaban exposure and anticoagulant protection.",
+      "evidence_ids": [
+        "SRC-RIVAROXABAN-PI"
+      ],
+      "severity_context": "Label avoidance language; variable supplement exposure.",
+      "source_locator": "7.1; 7.3",
+      "supporting_passage": "St John's wort is a named strong inducer.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SIMVASTATIN-CLARITHROMYCIN",
+      "drugs": [
+        "simvastatin",
+        "clarithromycin"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A4 inhibition",
+      "text": "Clarithromycin can increase simvastatin exposure and the risk of myopathy and rhabdomyolysis.",
+      "evidence_ids": [
+        "SRC-SIMVASTATIN-PI"
+      ],
+      "severity_context": "Concomitant use is contraindicated in the label.",
+      "source_locator": "7.1 Table 2, strong CYP3A4 inhibitors",
+      "supporting_passage": "Clarithromycin is a named macrolide inhibitor.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SIMVASTATIN-AMIODARONE",
+      "drugs": [
+        "simvastatin",
+        "amiodarone"
+      ],
+      "severity": "major",
+      "pathway": "increased statin exposure and muscle-toxicity risk",
+      "text": "Amiodarone with simvastatin increases myopathy risk; simvastatin dose and patient context matter.",
+      "evidence_ids": [
+        "SRC-SIMVASTATIN-PI"
+      ],
+      "severity_context": "Label imposes a simvastatin dose restriction.",
+      "source_locator": "7.1 Table 2; 12.3",
+      "supporting_passage": "Amiodarone is listed among myopathy-risk combinations.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SIMVASTATIN-VERAPAMIL",
+      "drugs": [
+        "simvastatin",
+        "verapamil"
+      ],
+      "severity": "major",
+      "pathway": "increased statin exposure and muscle-toxicity risk",
+      "text": "Verapamil with simvastatin increases myopathy risk; simvastatin dose and patient context matter.",
+      "evidence_ids": [
+        "SRC-SIMVASTATIN-PI"
+      ],
+      "severity_context": "Label imposes a simvastatin dose restriction.",
+      "source_locator": "7.1 Table 2; 12.3",
+      "supporting_passage": "Verapamil is listed among myopathy-risk combinations.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SERTRALINE-LINEZOLID",
+      "drugs": [
+        "sertraline",
+        "linezolid"
+      ],
+      "severity": "major",
+      "pathway": "SSRI plus monoamine oxidase inhibition",
+      "text": "Linezolid with sertraline increases serotonin-toxicity risk through a serotonergic pharmacodynamic interaction.",
+      "evidence_ids": [
+        "SRC-SERTRALINE-PI"
+      ],
+      "severity_context": "Concomitant use is contraindicated in the label.",
+      "source_locator": "4; 5.2; 7.1 Table 4",
+      "supporting_passage": "Linezolid is a named MAOI interaction.",
+      "category": "serotonergic",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SERTRALINE-STJOHNS-WORT",
+      "drugs": [
+        "sertraline",
+        "st. john's wort"
+      ],
+      "severity": "major",
+      "pathway": "additive serotonergic effects",
+      "text": "St John's wort with sertraline increases serotonin-toxicity risk; the pair alone is not diagnostic.",
+      "evidence_ids": [
+        "SRC-SERTRALINE-PI"
+      ],
+      "severity_context": "Risk depends on exposure and recorded findings.",
+      "source_locator": "7.1 Table 4, other serotonergic drugs",
+      "supporting_passage": "St John's wort is a named serotonergic exposure.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SPIRONOLACTONE-LISINOPRIL",
+      "drugs": [
+        "spironolactone",
+        "lisinopril"
+      ],
+      "severity": "major",
+      "pathway": "additive potassium retention",
+      "text": "Spironolactone with lisinopril can increase hyperkalaemia risk through combined potassium-retaining effects.",
+      "evidence_ids": [
+        "SRC-SPIRONOLACTONE-PI"
+      ],
+      "severity_context": "Potential severe hyperkalaemia; renal function and potassium matter.",
+      "source_locator": "5.1; 7.1, ACE inhibitors",
+      "supporting_passage": "ACE inhibitors are listed as potassium-increasing medicines.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SPIRONOLACTONE-TRIMETHOPRIM-SULFAMETHOXAZOLE",
+      "drugs": [
+        "spironolactone",
+        "trimethoprim-sulfamethoxazole"
+      ],
+      "severity": "major",
+      "pathway": "additive potassium retention",
+      "text": "The trimethoprim component of cotrimoxazole can add to spironolactone-associated hyperkalaemia risk.",
+      "evidence_ids": [
+        "SRC-SPIRONOLACTONE-PI"
+      ],
+      "severity_context": "Potential severe hyperkalaemia; measured potassium is needed.",
+      "source_locator": "7.1, trimethoprim",
+      "supporting_passage": "Trimethoprim is listed as a potassium-increasing medicine.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SPIRONOLACTONE-POTASSIUM-CHLORIDE",
+      "drugs": [
+        "spironolactone",
+        "potassium chloride"
+      ],
+      "severity": "major",
+      "pathway": "potassium supplementation with potassium retention",
+      "text": "Potassium supplementation with spironolactone can increase hyperkalaemia risk.",
+      "evidence_ids": [
+        "SRC-SPIRONOLACTONE-PI"
+      ],
+      "severity_context": "Potential severe hyperkalaemia; formulation and dose matter.",
+      "source_locator": "5.1; 7.1, potassium supplementation",
+      "supporting_passage": "Potassium supplements add to hyperkalaemia risk.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SPIRONOLACTONE-LITHIUM",
+      "drugs": [
+        "spironolactone",
+        "lithium"
+      ],
+      "severity": "major",
+      "pathway": "reduced lithium renal clearance",
+      "text": "Spironolactone can reduce lithium renal clearance and increase lithium-toxicity risk.",
+      "evidence_ids": [
+        "SRC-SPIRONOLACTONE-PI"
+      ],
+      "severity_context": "Lithium concentrations and renal context require assessment.",
+      "source_locator": "7.2",
+      "supporting_passage": "The label describes reduced lithium renal clearance.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-TACROLIMUS-CLARITHROMYCIN",
+      "drugs": [
+        "tacrolimus",
+        "clarithromycin"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A inhibition",
+      "text": "Clarithromycin can increase tacrolimus concentrations and toxicity risk through CYP3A inhibition.",
+      "evidence_ids": [
+        "SRC-TACROLIMUS-PI"
+      ],
+      "severity_context": "Rapid concentration increases can occur; formulation matters.",
+      "source_locator": "7.2 Table 15, strong inhibitors",
+      "supporting_passage": "Clarithromycin is a named CYP3A inhibitor.",
+      "category": "immunosuppressants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-TACROLIMUS-RIFAMPIN",
+      "drugs": [
+        "tacrolimus",
+        "rifampin"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A induction",
+      "text": "Rifampin can reduce tacrolimus concentrations and increase risk of loss of immunosuppression.",
+      "evidence_ids": [
+        "SRC-TACROLIMUS-PI"
+      ],
+      "severity_context": "Possible transplant rejection; levels require measurement.",
+      "source_locator": "7.2 Table 15, strong inducers",
+      "supporting_passage": "Rifampin is a named CYP3A inducer.",
+      "category": "immunosuppressants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-TACROLIMUS-CANNABIDIOL",
+      "drugs": [
+        "tacrolimus",
+        "cannabidiol"
+      ],
+      "severity": "major",
+      "pathway": "reported increase in tacrolimus exposure",
+      "text": "Cannabidiol can increase tacrolimus blood levels; the clinical mechanism is not specified here.",
+      "evidence_ids": [
+        "SRC-TACROLIMUS-PI"
+      ],
+      "severity_context": "Potential toxicity; cannabidiol dose and formulation matter.",
+      "source_locator": "7.3",
+      "supporting_passage": "The label reports increased tacrolimus blood levels.",
+      "category": "supplements",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-TACROLIMUS-GRAPEFRUIT-JUICE",
+      "drugs": [
+        "tacrolimus",
+        "grapefruit juice"
+      ],
+      "severity": "major",
+      "pathway": "CYP3A inhibition",
+      "text": "Grapefruit juice can increase tacrolimus concentrations and toxicity risk through CYP3A inhibition.",
+      "evidence_ids": [
+        "SRC-TACROLIMUS-PI"
+      ],
+      "severity_context": "Effect depends on juice concentration and amount.",
+      "source_locator": "7.2 Table 15, grapefruit",
+      "supporting_passage": "Juice strength affects the inhibitor classification.",
+      "category": "immunosuppressants",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-LITHIUM-IBUPROFEN",
+      "drugs": [
+        "lithium",
+        "ibuprofen"
+      ],
+      "severity": "major",
+      "pathway": "reduced renal blood flow and lithium clearance",
+      "text": "Ibuprofen can reduce lithium renal clearance and increase serum lithium concentrations.",
+      "evidence_ids": [
+        "SRC-LITHIUM-PI"
+      ],
+      "severity_context": "Potential lithium toxicity; levels and renal status matter.",
+      "source_locator": "7.1 Table 4, NSAIDs",
+      "supporting_passage": "Ibuprofen is a named NSAID example.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-LITHIUM-LISINOPRIL",
+      "drugs": [
+        "lithium",
+        "lisinopril"
+      ],
+      "severity": "major",
+      "pathway": "increased steady-state lithium concentration",
+      "text": "Lisinopril can increase steady-state lithium concentrations and toxicity risk.",
+      "evidence_ids": [
+        "SRC-LITHIUM-PI"
+      ],
+      "severity_context": "Lithium levels and renal context require assessment.",
+      "source_locator": "7.1 Table 4, renin-angiotensin antagonists",
+      "supporting_passage": "Lisinopril is a named interacting medicine.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-SILDENAFIL-NITROGLYCERIN",
+      "drugs": [
+        "sildenafil",
+        "nitroglycerin"
+      ],
+      "severity": "major",
+      "pathway": "potentiation of nitrate-related cGMP vasodilation",
+      "text": "Sildenafil can potentiate nitroglycerin-related hypotension through the nitric oxide/cGMP pathway.",
+      "evidence_ids": [
+        "SRC-SILDENAFIL-PI"
+      ],
+      "severity_context": "Concomitant nitrate exposure is contraindicated in the label.",
+      "source_locator": "4.1; 7.1; 12.2",
+      "supporting_passage": "The label identifies potentiation of nitrate hypotension.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-DIGOXIN-AMIODARONE",
+      "drugs": [
+        "digoxin",
+        "amiodarone"
+      ],
+      "severity": "major",
+      "pathway": "P-gp-related pharmacokinetic interaction",
+      "text": "Amiodarone can increase digoxin concentrations and digoxin-toxicity risk.",
+      "evidence_ids": [
+        "SRC-DIGOXIN-PI"
+      ],
+      "severity_context": "Narrow therapeutic index; exposure requires measurement.",
+      "source_locator": "7.1; 7.2, amiodarone row",
+      "supporting_passage": "The table reports increased digoxin concentration.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    },
+    {
+      "id": "REL-DIGOXIN-VERAPAMIL",
+      "drugs": [
+        "digoxin",
+        "verapamil"
+      ],
+      "severity": "major",
+      "pathway": "P-gp-related pharmacokinetic interaction",
+      "text": "Verapamil can increase digoxin concentrations and digoxin-toxicity risk.",
+      "evidence_ids": [
+        "SRC-DIGOXIN-PI"
+      ],
+      "severity_context": "Narrow therapeutic index; exposure requires measurement.",
+      "source_locator": "7.1; 7.2, verapamil row",
+      "supporting_passage": "The table reports increased digoxin concentration.",
+      "category": "cardiovascular",
+      "knowledge_type": "curated_relation",
+      "severity_basis": "Prototype qualitative grouping from source warnings; not a validated commercial severity grade or patient triage score",
+      "audit_status": "primary_source_checked",
+      "reviewed_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; not independent clinical validation",
+      "passage_kind": "paraphrased_source_summary",
+      "relation_version": "2026-11-10.1"
+    }
+  ],
+  "aliases": {
+    "coumadin": "warfarin",
+    "diflucan": "fluconazole",
+    "zoloft": "sertraline",
+    "ultram": "tramadol",
+    "cyclosporine": "ciclosporin",
+    "cyclosporin": "ciclosporin",
+    "neoral": "ciclosporin",
+    "sandimmune": "ciclosporin",
+    "st johns wort": "st. john's wort",
+    "st. johns wort": "st. john's wort",
+    "st john's wort": "st. john's wort",
+    "saint john's wort": "st. john's wort",
+    "hypericum perforatum": "st. john's wort",
+    "prograf": "tacrolimus",
+    "lanoxin": "digoxin",
+    "dilantin": "phenytoin",
+    "zocor": "simvastatin",
+    "lipitor": "atorvastatin",
+    "glucotrol": "glipizide",
+    "glibenclamide": "glyburide",
+    "glucophage": "metformin",
+    "tylenol": "acetaminophen",
+    "paracetamol": "acetaminophen",
+    "cotrimoxazole": "trimethoprim-sulfamethoxazole",
+    "co-trimoxazole": "trimethoprim-sulfamethoxazole",
+    "bactrim": "trimethoprim-sulfamethoxazole",
+    "septra": "trimethoprim-sulfamethoxazole",
+    "rifampicin": "rifampin",
+    "eliquis": "apixaban",
+    "xarelto": "rivaroxaban",
+    "aldactone": "spironolactone",
+    "viagra": "sildenafil",
+    "cbd": "cannabidiol",
+    "glyceryl trinitrate": "nitroglycerin"
+  },
+  "known_names": [
+    "acetaminophen",
+    "amiodarone",
+    "amoxicillin",
+    "apixaban",
+    "aspirin",
+    "atorvastatin",
+    "cannabidiol",
+    "ciclosporin",
+    "clarithromycin",
+    "digoxin",
+    "fluconazole",
+    "glipizide",
+    "glyburide",
+    "grapefruit juice",
+    "ibuprofen",
+    "ketoconazole",
+    "linezolid",
+    "lisinopril",
+    "lithium",
+    "metformin",
+    "nitroglycerin",
+    "phenytoin",
+    "potassium chloride",
+    "rifampin",
+    "rivaroxaban",
+    "sertraline",
+    "sildenafil",
+    "simvastatin",
+    "spironolactone",
+    "st. john's wort",
+    "tacrolimus",
+    "tramadol",
+    "trimethoprim-sulfamethoxazole",
+    "verapamil",
+    "warfarin"
+  ],
+  "quarantined_legacy_data": [
+    "interactions.json",
+    "interactions_seed.json",
+    "herbs.json",
+    "cyp_profiles.json",
+    "drug_classes.json",
+    "pubmed_cache/*"
+  ],
+  "quarantine_reason": "Legacy records have not passed relation-specific source audit. They are never loaded by version 2 or its comparator. Name recognition alone does not establish interaction coverage.",
+  "source_audits": [
+    {
+      "source_id": "SRC-WARFARIN-PI",
+      "set_id": "91fa852c-b43d-4a55-983b-74aa6827125d",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d&version=4",
+      "citation": "COUMADIN (warfarin sodium) prescribing information. DailyMed/NLM. Sections 7.1 Tables 2; 7.2 Table 3. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v4, effective 20121115",
+      "sections": "7.1 Tables 2; 7.2 Table 3",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "2012-11-15",
+      "spl_version": "4",
+      "spl_effective_date": "20121115",
+      "content_sha256": "ac3324fdb5afdb7488bf2c757234dc89a3db38ed765873cd5293312158c94cb9",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/91fa852c-b43d-4a55-983b-74aa6827125d.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=91fa852c-b43d-4a55-983b-74aa6827125d&version=4"
+    },
+    {
+      "source_id": "SRC-APIXABAN-PI",
+      "set_id": "7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e&version=2",
+      "citation": "ELIQUIS (apixaban) prescribing information. DailyMed/NLM. Sections 7.1; 7.2. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v2, effective 20260911",
+      "sections": "7.1; 7.2",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "2026-09-11",
+      "spl_version": "2",
+      "spl_effective_date": "20260911",
+      "content_sha256": "974fe89b9bbd4981b90ec49e065eeb2354b5bae72a3f54ae345b442073faa4d0",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=7be1f4c1-bb2f-4ded-ae9a-515d2a22f93e&version=2"
+    },
+    {
+      "source_id": "SRC-RIVAROXABAN-PI",
+      "set_id": "d0e105f6-28f3-45ee-83bd-7d458835242b",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b&version=28",
+      "citation": "XARELTO (rivaroxaban) prescribing information. DailyMed/NLM. Sections 7.1; 7.2; 7.3. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v28, effective 20260812",
+      "sections": "7.1; 7.2; 7.3",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "2026-08-12",
+      "spl_version": "28",
+      "spl_effective_date": "20260812",
+      "content_sha256": "e95b56a54af6be97577811abca4fbcbfc9c849dc29be0a03c21103a9abb1e251",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/d0e105f6-28f3-45ee-83bd-7d458835242b.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d0e105f6-28f3-45ee-83bd-7d458835242b&version=28"
+    },
+    {
+      "source_id": "SRC-SIMVASTATIN-PI",
+      "set_id": "d053fee4-b797-4a82-8865-0b4d08b14990",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d053fee4-b797-4a82-8865-0b4d08b14990&version=8",
+      "citation": "Simvastatin prescribing information. DailyMed/NLM. Sections 7.1 Table 2; 12.3. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v8, effective 20260819",
+      "sections": "7.1 Table 2; 12.3",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "2026-08-19",
+      "spl_version": "8",
+      "spl_effective_date": "20260819",
+      "content_sha256": "efff1743ddefddb3e88fb9406291de77410ab7bb1d70d776aa60b4cdec78cedd",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/d053fee4-b797-4a82-8865-0b4d08b14990.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d053fee4-b797-4a82-8865-0b4d08b14990&version=8"
+    },
+    {
+      "source_id": "SRC-SERTRALINE-PI",
+      "set_id": "a6d0f35c-f4f4-456d-b8d9-d56297261ad6",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6d0f35c-f4f4-456d-b8d9-d56297261ad6&version=5",
+      "citation": "Sertraline HCl prescribing information. DailyMed/NLM. Sections 4; 5.2; 7.1 Table 4. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v5, effective 20261030",
+      "sections": "4; 5.2; 7.1 Table 4",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "2026-10-30",
+      "spl_version": "5",
+      "spl_effective_date": "20261030",
+      "content_sha256": "76f5c9b85d2a28e2081d90563e55bb4f8fcf3310476e0a4b488c700de8070be7",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/a6d0f35c-f4f4-456d-b8d9-d56297261ad6.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=a6d0f35c-f4f4-456d-b8d9-d56297261ad6&version=5"
+    },
+    {
+      "source_id": "SRC-SPIRONOLACTONE-PI",
+      "set_id": "0fed2822-3a03-4b64-9857-c682fcd462bc",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc&version=25",
+      "citation": "ALDACTONE (spironolactone) prescribing information. DailyMed/NLM. Sections 5.1; 7.1; 7.2. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v25, effective 20251128",
+      "sections": "5.1; 7.1; 7.2",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "version-25",
+      "spl_version": "25",
+      "spl_effective_date": "20251128",
+      "content_sha256": "10f13b953da48589deadb4ed4e3f010387c81655ca83677433f06f70df1e0ec4",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/0fed2822-3a03-4b64-9857-c682fcd462bc.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=0fed2822-3a03-4b64-9857-c682fcd462bc&version=25"
+    },
+    {
+      "source_id": "SRC-TACROLIMUS-PI",
+      "set_id": "651bd506-96b0-43e5-a4dd-db03bf9154c9",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651bd506-96b0-43e5-a4dd-db03bf9154c9&version=3",
+      "citation": "Tacrolimus capsules prescribing information. DailyMed/NLM. Sections 7.2 Table 15; 7.3. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v3, effective 20261010",
+      "sections": "7.2 Table 15; 7.3",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "version-2",
+      "spl_version": "3",
+      "spl_effective_date": "20261010",
+      "content_sha256": "a1fbf0141b735026b5902cc7d391868fa32cb08b6b4ead226785ded1f4a7fe77",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/651bd506-96b0-43e5-a4dd-db03bf9154c9.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=651bd506-96b0-43e5-a4dd-db03bf9154c9&version=3"
+    },
+    {
+      "source_id": "SRC-LITHIUM-PI",
+      "set_id": "2b81eabc-5c5a-4b63-88d4-3f13b45a683e",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b81eabc-5c5a-4b63-88d4-3f13b45a683e&version=1",
+      "citation": "Lithium carbonate prescribing information. DailyMed/NLM. Sections 7.1 Table 4. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v1, effective 20210624",
+      "sections": "7.1 Table 4",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "accessed-2026-11-10",
+      "spl_version": "1",
+      "spl_effective_date": "20210624",
+      "content_sha256": "1b29b14026d1a5c8e17cb57a432e099df33ac42c61d86fe202b2a6bcb76016bb",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/2b81eabc-5c5a-4b63-88d4-3f13b45a683e.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=2b81eabc-5c5a-4b63-88d4-3f13b45a683e&version=1"
+    },
+    {
+      "source_id": "SRC-SILDENAFIL-PI",
+      "set_id": "d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e&version=6",
+      "citation": "VIAGRA (sildenafil) prescribing information. DailyMed/NLM. Sections 4.1; 7.1; 12.2. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v6, effective 20231117",
+      "sections": "4.1; 7.1; 12.2",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "accessed-2026-11-10",
+      "spl_version": "6",
+      "spl_effective_date": "20231117",
+      "content_sha256": "ce1c4b34bd3137d749b7aa8ff6adeac27eccfa659b40a58441af9d4219b43437",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d905dc8d-917f-4ea3-a4ee-a1ecf6967d4e&version=6"
+    },
+    {
+      "source_id": "SRC-DIGOXIN-PI",
+      "set_id": "e104c3c5-e4b8-7dbd-e053-2995a90ae339",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e104c3c5-e4b8-7dbd-e053-2995a90ae339&version=5",
+      "citation": "Digoxin tablets prescribing information. DailyMed/NLM. Sections 7.1; 7.2. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v5, effective 20261104",
+      "sections": "7.1; 7.2",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "accessed-2026-11-10",
+      "spl_version": "5",
+      "spl_effective_date": "20261104",
+      "content_sha256": "1f34403eb6e0d28aa08a91c95e7f26e362ef7d025781f30c37c7e742dc78f729",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/e104c3c5-e4b8-7dbd-e053-2995a90ae339.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=e104c3c5-e4b8-7dbd-e053-2995a90ae339&version=5"
+    },
+    {
+      "source_id": "SRC-FLUCONAZOLE",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5",
+      "citation": "Fluconazole prescribing information Drug Interactions. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v5, effective 20230101",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "setid-88d9904c-0c21-4188-95e2-6479bdf359df",
+      "spl_version": "5",
+      "spl_effective_date": "20230101",
+      "content_sha256": "76977597cafab63e81eedf5185b1ceb9a533a3841617c96b334ebc7ab98b0c4d",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/88d9904c-0c21-4188-95e2-6479bdf359df.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5"
+    },
+    {
+      "source_id": "SRC-SJW",
+      "source_url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/st-johns-wort-information-sheet-health-care-professionals",
+      "citation": "St Johns Wort information sheet for health care professionals. Accessed 2026-11-10.",
+      "observed_label_version": "tga-accessed-2026-11-09",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary"
+    },
+    {
+      "source_id": "SRC-TRAMADOL",
+      "source_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1",
+      "citation": "Tramadol prescribing information Serotonin Syndrome Risk. Accessed 2026-11-10.",
+      "observed_label_version": "SPL v1, effective 20260622",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary",
+      "initial_web_version_note": "setid-54d74939-301b-e603-e063-6394a90a3b03",
+      "spl_version": "1",
+      "spl_effective_date": "20260622",
+      "content_sha256": "076a488b9b34171986cc1f2cb2a5a9e811edd8969d5201c1951219b474550248",
+      "local_xml": ".cache/corpus_sources/2026-11-10.1/54d74939-301b-e603-e063-6394a90a3b03.xml",
+      "pin_status": "xml_snapshot_pinned",
+      "pinned_url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1"
+    },
+    {
+      "source_id": "SRC-HUNTER",
+      "source_url": "https://doi.org/10.1093/qjmed/hcg109",
+      "citation": "The Hunter Serotonin Toxicity Criteria Dunkley et al. Accessed 2026-11-10.",
+      "observed_label_version": "doi-10.1093-qjmed-hcg109",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary"
+    },
+    {
+      "source_id": "SRC-BLEEDING",
+      "source_url": "https://www.nhs.uk/medicines/anticoagulants/side-effects/",
+      "citation": "NHS Anticoagulant medicines Side effects. Accessed 2026-11-10.",
+      "observed_label_version": "accessed-2026-11-09",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary"
+    },
+    {
+      "source_id": "SRC-CHEST",
+      "source_url": "https://www.nhs.uk/symptoms/chest-pain/",
+      "citation": "NHS Chest pain. Accessed 2026-11-10.",
+      "observed_label_version": "accessed-2026-11-09",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary"
+    },
+    {
+      "source_id": "SRC-SEIZURE",
+      "source_url": "https://www.nhs.uk/symptoms/what-to-do-if-someone-has-a-seizure-fit/",
+      "citation": "NHS What to do if someone has a seizure. Accessed 2026-11-10.",
+      "observed_label_version": "accessed-2026-11-09",
+      "sections": "See each relation's source_locator; safety sources retain configured-rule scope",
+      "audit_status": "primary_source_checked",
+      "checked_on": "2026-11-10",
+      "auditor": "Codex-assisted primary-source audit; no independent clinical reviewer",
+      "passage_kind": "paraphrased_source_summary"
+    }
+  ],
+  "coverage_limitations": [
+    "A deliberately selected interaction snapshot, not a comprehensive clinical drug database.",
+    "Name recognition, absent relations and negative controls do not establish clinical safety.",
+    "Dose, route, formulation, timing, renal function and measured concentrations can change clinical significance.",
+    "Severity is a qualitative curation category, not a validated patient triage score.",
+    "Retrieved literature and generated hypotheses are not promoted to curated relations automatically.",
+    "Primary-source checking was AI-assisted; no independent clinician audit or clinical validation is claimed."
+  ],
+  "literature_policy": {
+    "knowledge_type": "literature_derived_hypothesis",
+    "documented_eligible": false,
+    "notice": "PubMed records establish source identity. Generated claims require a separate relation-level source audit before curation."
+  }
+}

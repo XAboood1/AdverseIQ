@@ -1,0 +1,2030 @@
+{
+  "warfarin": {
+    "rapid": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "rapid",
+      "request": {
+        "medications": [
+          {
+            "id": "w",
+            "displayName": "Warfarin",
+            "genericName": "warfarin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "f",
+            "displayName": "Fluconazole",
+            "genericName": "fluconazole",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-10-30"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New bruising and prolonged minor bleeding",
+            "severity": "moderate",
+            "onset": "2026-11-03"
+          }
+        ],
+        "strategy": "rapid",
+        "patientContext": {
+          "age": 72,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "present",
+            "majorBleeding": "absent",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-WARFARIN-FLUCONAZOLE",
+          "drugs": [
+            "warfarin",
+            "fluconazole"
+          ],
+          "summary": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+          "pathway": "CYP2C9 inhibition",
+          "evidence_ids": [
+            "SRC-FLUCONAZOLE"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+      "mechanism_chains": [],
+      "timeline": [],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-BLEEDING",
+          "title": "NHS Anticoagulant medicines Side effects",
+          "year": "accessed 2026",
+          "url": "https://www.nhs.uk/medicines/anticoagulants/side-effects/",
+          "source": "guideline",
+          "passage": "Source summary: severe, recurrent or unstoppable bleeding requires immediate medical attention; bleeding symptoms warrant assessment.",
+          "retrieved_at": "2026-11-09",
+          "version": "accessed-2026-11-09",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-FLUCONAZOLE",
+          "title": "Fluconazole prescribing information Drug Interactions",
+          "year": "label version accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5",
+          "source": "label",
+          "passage": "Source summary: fluconazole can increase warfarin effects, phenytoin and ciclosporin exposure, and statin muscle toxicity; sulfonylurea coadministration can cause hypoglycaemia.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-88d9904c-0c21-4188-95e2-6479bdf359df-v5-20230101-sha256:76977597cafab63e",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Measured INR and bleeding severity",
+        "Other medicines, supplements and alternative causes of bruising",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-ACTIVE-BLEEDING",
+            "urgency": "urgent",
+            "message": "Active bleeding is recorded and needs prompt clinical assessment. Severity and relevant measurements are not established by this prototype.",
+            "evidence_ids": [
+              "SRC-BLEEDING"
+            ]
+          }
+        ],
+        "hunter_status": "no_recorded_pattern",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "b2870ae2d957c65246e3b532169fc0a1dd7197ce7ecf519aa327be5a2db59e18",
+        "evidence_sha256": "ea15d2f1bbebc507e2806098a4c6cf508c2e3ac5d1c60c45ada8dc8291a314f7",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "mechanism": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "mechanism",
+      "request": {
+        "medications": [
+          {
+            "id": "w",
+            "displayName": "Warfarin",
+            "genericName": "warfarin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "f",
+            "displayName": "Fluconazole",
+            "genericName": "fluconazole",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-10-30"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New bruising and prolonged minor bleeding",
+            "severity": "moderate",
+            "onset": "2026-11-03"
+          }
+        ],
+        "strategy": "mechanism",
+        "patientContext": {
+          "age": 72,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "present",
+            "majorBleeding": "absent",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-WARFARIN-FLUCONAZOLE",
+          "drugs": [
+            "warfarin",
+            "fluconazole"
+          ],
+          "summary": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+          "pathway": "CYP2C9 inhibition",
+          "evidence_ids": [
+            "SRC-FLUCONAZOLE"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [
+        {
+          "id": "H1",
+          "description": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+          "steps": [
+            {
+              "id": "H1-C1",
+              "text": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+              "relation_id": "REL-WARFARIN-FLUCONAZOLE",
+              "drugs": [
+                "warfarin",
+                "fluconazole"
+              ],
+              "evidence_ids": [
+                "SRC-FLUCONAZOLE"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+              "relation_id": null,
+              "drugs": [
+                "warfarin",
+                "fluconazole"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_context": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "limiting_context": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-01",
+          "kind": "medication_start",
+          "description": "Warfarin"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "medication_change",
+          "description": "Fluconazole"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "symptom_onset",
+          "description": "New bruising and prolonged minor bleeding"
+        }
+      ],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-BLEEDING",
+          "title": "NHS Anticoagulant medicines Side effects",
+          "year": "accessed 2026",
+          "url": "https://www.nhs.uk/medicines/anticoagulants/side-effects/",
+          "source": "guideline",
+          "passage": "Source summary: severe, recurrent or unstoppable bleeding requires immediate medical attention; bleeding symptoms warrant assessment.",
+          "retrieved_at": "2026-11-09",
+          "version": "accessed-2026-11-09",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-FLUCONAZOLE",
+          "title": "Fluconazole prescribing information Drug Interactions",
+          "year": "label version accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5",
+          "source": "label",
+          "passage": "Source summary: fluconazole can increase warfarin effects, phenytoin and ciclosporin exposure, and statin muscle toxicity; sulfonylurea coadministration can cause hypoglycaemia.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-88d9904c-0c21-4188-95e2-6479bdf359df-v5-20230101-sha256:76977597cafab63e",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Measured INR and bleeding severity",
+        "Other medicines, supplements and alternative causes of bruising",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-ACTIVE-BLEEDING",
+            "urgency": "urgent",
+            "message": "Active bleeding is recorded and needs prompt clinical assessment. Severity and relevant measurements are not established by this prototype.",
+            "evidence_ids": [
+              "SRC-BLEEDING"
+            ]
+          }
+        ],
+        "hunter_status": "no_recorded_pattern",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "de1c0f9878609ddb61725d9478dbfb30a018528d7349ed37b59598550982c072",
+        "evidence_sha256": "ea15d2f1bbebc507e2806098a4c6cf508c2e3ac5d1c60c45ada8dc8291a314f7",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "hypothesis": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "hypothesis",
+      "request": {
+        "medications": [
+          {
+            "id": "w",
+            "displayName": "Warfarin",
+            "genericName": "warfarin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "f",
+            "displayName": "Fluconazole",
+            "genericName": "fluconazole",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-10-30"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New bruising and prolonged minor bleeding",
+            "severity": "moderate",
+            "onset": "2026-11-03"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 72,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "present",
+            "majorBleeding": "absent",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "warfarin",
+        "fluconazole"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-WARFARIN-FLUCONAZOLE",
+          "drugs": [
+            "warfarin",
+            "fluconazole"
+          ],
+          "summary": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+          "pathway": "CYP2C9 inhibition",
+          "evidence_ids": [
+            "SRC-FLUCONAZOLE"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [],
+      "timeline": [
+        {
+          "date": "2026-09-01",
+          "kind": "medication_start",
+          "description": "Warfarin"
+        },
+        {
+          "date": "2026-10-30",
+          "kind": "medication_change",
+          "description": "Fluconazole"
+        },
+        {
+          "date": "2026-11-03",
+          "kind": "symptom_onset",
+          "description": "New bruising and prolonged minor bleeding"
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "description": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+          "claims": [
+            {
+              "id": "H1-C1",
+              "text": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+              "relation_id": "REL-WARFARIN-FLUCONAZOLE",
+              "drugs": [
+                "warfarin",
+                "fluconazole"
+              ],
+              "evidence_ids": [
+                "SRC-FLUCONAZOLE"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+              "relation_id": null,
+              "drugs": [
+                "warfarin",
+                "fluconazole"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_evidence": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "conflicting_evidence": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "support": "indirect",
+          "narrative_status": "preloaded_illustration"
+        },
+        {
+          "id": "H2",
+          "description": "A non-drug condition or another unrecorded exposure remains possible.",
+          "claims": [],
+          "supporting_evidence": [],
+          "conflicting_evidence": [
+            "A full clinical history and examination are missing."
+          ],
+          "support": "insufficient_support",
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "SRC-BLEEDING",
+          "title": "NHS Anticoagulant medicines Side effects",
+          "year": "accessed 2026",
+          "url": "https://www.nhs.uk/medicines/anticoagulants/side-effects/",
+          "source": "guideline",
+          "passage": "Source summary: severe, recurrent or unstoppable bleeding requires immediate medical attention; bleeding symptoms warrant assessment.",
+          "retrieved_at": "2026-11-09",
+          "version": "accessed-2026-11-09",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-FLUCONAZOLE",
+          "title": "Fluconazole prescribing information Drug Interactions",
+          "year": "label version accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=88d9904c-0c21-4188-95e2-6479bdf359df&version=5",
+          "source": "label",
+          "passage": "Source summary: fluconazole can increase warfarin effects, phenytoin and ciclosporin exposure, and statin muscle toxicity; sulfonylurea coadministration can cause hypoglycaemia.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-88d9904c-0c21-4188-95e2-6479bdf359df-v5-20230101-sha256:76977597cafab63e",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Measured INR and bleeding severity",
+        "Other medicines, supplements and alternative causes of bruising",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-ACTIVE-BLEEDING",
+            "urgency": "urgent",
+            "message": "Active bleeding is recorded and needs prompt clinical assessment. Severity and relevant measurements are not established by this prototype.",
+            "evidence_ids": [
+              "SRC-BLEEDING"
+            ]
+          }
+        ],
+        "hunter_status": "no_recorded_pattern",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "ca50783575b2086c79f5c2b10d75ada602386cc101c1a0faa2a37f0c244bd2ed",
+        "evidence_sha256": "ea15d2f1bbebc507e2806098a4c6cf508c2e3ac5d1c60c45ada8dc8291a314f7",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [
+        {
+          "id": "patient-root",
+          "type": "patientNode",
+          "data": {
+            "label": "Synthetic case"
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "id": "H1",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+            "support": "indirect",
+            "color": "#fbbf24",
+            "status": "indirect"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 160
+          }
+        },
+        {
+          "id": "H1-C1",
+          "type": "mechanismNode",
+          "data": {
+            "label": "Fluconazole can inhibit warfarin metabolism and increase anticoagulation and bleeding risk. Symptoms do not establish an INR or prove causality.",
+            "support": "documented",
+            "evidence_ids": [
+              "SRC-FLUCONAZOLE"
+            ],
+            "color": "#34d399"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 420
+          }
+        },
+        {
+          "id": "H1-C2",
+          "type": "mechanismNode",
+          "data": {
+            "label": "Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+            "support": "insufficient_support",
+            "evidence_ids": [],
+            "color": "#94a3b8"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 680
+          }
+        },
+        {
+          "id": "H2",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "A non-drug condition or another unrecorded exposure remains possible.",
+            "support": "insufficient_support",
+            "color": "#94a3b8",
+            "status": "insufficient_support"
+          },
+          "position": {
+            "x": 150.0,
+            "y": 160
+          }
+        }
+      ],
+      "tree_edges": [
+        {
+          "id": "root-H1",
+          "source": "patient-root",
+          "target": "H1"
+        },
+        {
+          "id": "edge-H1-C1",
+          "source": "H1",
+          "target": "H1-C1"
+        },
+        {
+          "id": "edge-H1-C2",
+          "source": "H1-C1",
+          "target": "H1-C2"
+        },
+        {
+          "id": "root-H2",
+          "source": "patient-root",
+          "target": "H2"
+        }
+      ]
+    }
+  },
+  "stjohnswort": {
+    "rapid": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "rapid",
+      "request": {
+        "medications": [
+          {
+            "id": "c",
+            "displayName": "Ciclosporin",
+            "genericName": "ciclosporin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-08-01",
+            "changeDate": null
+          },
+          {
+            "id": "j",
+            "displayName": "St. John's Wort",
+            "genericName": "st. john's wort",
+            "dose": null,
+            "frequency": null,
+            "isHerb": true,
+            "startDate": "2026-10-15",
+            "changeDate": null
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New fatigue after starting a supplement; ciclosporin level not measured",
+            "severity": "mild",
+            "onset": "2026-10-29"
+          }
+        ],
+        "strategy": "rapid",
+        "patientContext": {
+          "age": 58,
+          "sex": "M",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "ciclosporin",
+        "st. john's wort"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SJW-CICLOSPORIN",
+          "drugs": [
+            "st. john's wort",
+            "ciclosporin"
+          ],
+          "summary": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+          "pathway": "enzyme and transporter induction",
+          "evidence_ids": [
+            "SRC-SJW"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+      "mechanism_chains": [],
+      "timeline": [],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-SJW",
+          "title": "St Johns Wort information sheet for health care professionals",
+          "year": "accessed 2026",
+          "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/st-johns-wort-information-sheet-health-care-professionals",
+          "source": "regulator",
+          "passage": "Source summary: St Johns wort induces drug metabolism and transport; reported interactions include reduced ciclosporin, tacrolimus, warfarin, digoxin and contraceptive effects.",
+          "retrieved_at": "2026-11-09",
+          "version": "tga-accessed-2026-11-09",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Ciclosporin concentration and renal function",
+        "Transplant history, supplement formulation, adherence and alternative causes of fatigue",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "routine",
+        "message": "No configured red flag identified in the recorded structured findings. Missing findings and uncovered risks remain; this does not establish safety.",
+        "warnings": [],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "b26382258e946f1866d17c0da1546a47a231e0be65bcd6fadc22eb67650337db",
+        "evidence_sha256": "0253ca88b3f60da90b7324a4c73447eb90f784da4d625906d45e53386155a2db",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "mechanism": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "mechanism",
+      "request": {
+        "medications": [
+          {
+            "id": "c",
+            "displayName": "Ciclosporin",
+            "genericName": "ciclosporin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-08-01",
+            "changeDate": null
+          },
+          {
+            "id": "j",
+            "displayName": "St. John's Wort",
+            "genericName": "st. john's wort",
+            "dose": null,
+            "frequency": null,
+            "isHerb": true,
+            "startDate": "2026-10-15",
+            "changeDate": null
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New fatigue after starting a supplement; ciclosporin level not measured",
+            "severity": "mild",
+            "onset": "2026-10-29"
+          }
+        ],
+        "strategy": "mechanism",
+        "patientContext": {
+          "age": 58,
+          "sex": "M",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "ciclosporin",
+        "st. john's wort"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SJW-CICLOSPORIN",
+          "drugs": [
+            "st. john's wort",
+            "ciclosporin"
+          ],
+          "summary": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+          "pathway": "enzyme and transporter induction",
+          "evidence_ids": [
+            "SRC-SJW"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [
+        {
+          "id": "H1",
+          "description": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+          "steps": [
+            {
+              "id": "H1-C1",
+              "text": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+              "relation_id": "REL-SJW-CICLOSPORIN",
+              "drugs": [
+                "st. john's wort",
+                "ciclosporin"
+              ],
+              "evidence_ids": [
+                "SRC-SJW"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+              "relation_id": null,
+              "drugs": [
+                "st. john's wort",
+                "ciclosporin"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_context": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "limiting_context": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-08-01",
+          "kind": "medication_start",
+          "description": "Ciclosporin"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "medication_start",
+          "description": "St. John's Wort"
+        },
+        {
+          "date": "2026-10-29",
+          "kind": "symptom_onset",
+          "description": "New fatigue after starting a supplement; ciclosporin level not measured"
+        }
+      ],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-SJW",
+          "title": "St Johns Wort information sheet for health care professionals",
+          "year": "accessed 2026",
+          "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/st-johns-wort-information-sheet-health-care-professionals",
+          "source": "regulator",
+          "passage": "Source summary: St Johns wort induces drug metabolism and transport; reported interactions include reduced ciclosporin, tacrolimus, warfarin, digoxin and contraceptive effects.",
+          "retrieved_at": "2026-11-09",
+          "version": "tga-accessed-2026-11-09",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Ciclosporin concentration and renal function",
+        "Transplant history, supplement formulation, adherence and alternative causes of fatigue",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "routine",
+        "message": "No configured red flag identified in the recorded structured findings. Missing findings and uncovered risks remain; this does not establish safety.",
+        "warnings": [],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "840cf1dc00426cacb6a8210690596cc5cb5ad3dcce9d045dcfc78279681cf3d3",
+        "evidence_sha256": "0253ca88b3f60da90b7324a4c73447eb90f784da4d625906d45e53386155a2db",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "hypothesis": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "hypothesis",
+      "request": {
+        "medications": [
+          {
+            "id": "c",
+            "displayName": "Ciclosporin",
+            "genericName": "ciclosporin",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-08-01",
+            "changeDate": null
+          },
+          {
+            "id": "j",
+            "displayName": "St. John's Wort",
+            "genericName": "st. john's wort",
+            "dose": null,
+            "frequency": null,
+            "isHerb": true,
+            "startDate": "2026-10-15",
+            "changeDate": null
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New fatigue after starting a supplement; ciclosporin level not measured",
+            "severity": "mild",
+            "onset": "2026-10-29"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 58,
+          "sex": "M",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "unknown",
+            "diaphoresis": "unknown",
+            "tremor": "unknown",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "ciclosporin",
+        "st. john's wort"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SJW-CICLOSPORIN",
+          "drugs": [
+            "st. john's wort",
+            "ciclosporin"
+          ],
+          "summary": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+          "pathway": "enzyme and transporter induction",
+          "evidence_ids": [
+            "SRC-SJW"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [],
+      "timeline": [
+        {
+          "date": "2026-08-01",
+          "kind": "medication_start",
+          "description": "Ciclosporin"
+        },
+        {
+          "date": "2026-10-15",
+          "kind": "medication_start",
+          "description": "St. John's Wort"
+        },
+        {
+          "date": "2026-10-29",
+          "kind": "symptom_onset",
+          "description": "New fatigue after starting a supplement; ciclosporin level not measured"
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "description": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+          "claims": [
+            {
+              "id": "H1-C1",
+              "text": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+              "relation_id": "REL-SJW-CICLOSPORIN",
+              "drugs": [
+                "st. john's wort",
+                "ciclosporin"
+              ],
+              "evidence_ids": [
+                "SRC-SJW"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+              "relation_id": null,
+              "drugs": [
+                "st. john's wort",
+                "ciclosporin"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_evidence": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "conflicting_evidence": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "support": "indirect",
+          "narrative_status": "preloaded_illustration"
+        },
+        {
+          "id": "H2",
+          "description": "A non-drug condition or another unrecorded exposure remains possible.",
+          "claims": [],
+          "supporting_evidence": [],
+          "conflicting_evidence": [
+            "A full clinical history and examination are missing."
+          ],
+          "support": "insufficient_support",
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "SRC-SJW",
+          "title": "St Johns Wort information sheet for health care professionals",
+          "year": "accessed 2026",
+          "url": "https://www.tga.gov.au/safety/safety-monitoring-and-information/safety-alerts/st-johns-wort-information-sheet-health-care-professionals",
+          "source": "regulator",
+          "passage": "Source summary: St Johns wort induces drug metabolism and transport; reported interactions include reduced ciclosporin, tacrolimus, warfarin, digoxin and contraceptive effects.",
+          "retrieved_at": "2026-11-09",
+          "version": "tga-accessed-2026-11-09",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Ciclosporin concentration and renal function",
+        "Transplant history, supplement formulation, adherence and alternative causes of fatigue",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "routine",
+        "message": "No configured red flag identified in the recorded structured findings. Missing findings and uncovered risks remain; this does not establish safety.",
+        "warnings": [],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "4748675bc6caf5a4dc3d656f8a039f3a6b6f9cd7cdeeb8690b8f70b85207b83a",
+        "evidence_sha256": "0253ca88b3f60da90b7324a4c73447eb90f784da4d625906d45e53386155a2db",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [
+        {
+          "id": "patient-root",
+          "type": "patientNode",
+          "data": {
+            "label": "Synthetic case"
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "id": "H1",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+            "support": "indirect",
+            "color": "#fbbf24",
+            "status": "indirect"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 160
+          }
+        },
+        {
+          "id": "H1-C1",
+          "type": "mechanismNode",
+          "data": {
+            "label": "St Johns wort can reduce ciclosporin exposure through enzyme and transporter induction, with risk of loss of immunosuppression. Actual exposure requires measurement.",
+            "support": "documented",
+            "evidence_ids": [
+              "SRC-SJW"
+            ],
+            "color": "#34d399"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 420
+          }
+        },
+        {
+          "id": "H1-C2",
+          "type": "mechanismNode",
+          "data": {
+            "label": "Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+            "support": "insufficient_support",
+            "evidence_ids": [],
+            "color": "#94a3b8"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 680
+          }
+        },
+        {
+          "id": "H2",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "A non-drug condition or another unrecorded exposure remains possible.",
+            "support": "insufficient_support",
+            "color": "#94a3b8",
+            "status": "insufficient_support"
+          },
+          "position": {
+            "x": 150.0,
+            "y": 160
+          }
+        }
+      ],
+      "tree_edges": [
+        {
+          "id": "root-H1",
+          "source": "patient-root",
+          "target": "H1"
+        },
+        {
+          "id": "edge-H1-C1",
+          "source": "H1",
+          "target": "H1-C1"
+        },
+        {
+          "id": "edge-H1-C2",
+          "source": "H1-C1",
+          "target": "H1-C2"
+        },
+        {
+          "id": "root-H2",
+          "source": "patient-root",
+          "target": "H2"
+        }
+      ]
+    }
+  },
+  "serotonin": {
+    "rapid": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "rapid",
+      "request": {
+        "medications": [
+          {
+            "id": "s",
+            "displayName": "Sertraline",
+            "genericName": "sertraline",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "t",
+            "displayName": "Tramadol",
+            "genericName": "tramadol",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-11-01"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed",
+            "severity": "severe",
+            "onset": "2026-11-02"
+          }
+        ],
+        "strategy": "rapid",
+        "patientContext": {
+          "age": 45,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "present",
+            "diaphoresis": "present",
+            "tremor": "present",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "sertraline",
+        "tramadol"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SERTRALINE-TRAMADOL",
+          "drugs": [
+            "sertraline",
+            "tramadol"
+          ],
+          "summary": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+          "pathway": "additive serotonergic effects",
+          "evidence_ids": [
+            "SRC-TRAMADOL"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+      "mechanism_chains": [],
+      "timeline": [],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-HUNTER",
+          "title": "The Hunter Serotonin Toxicity Criteria Dunkley et al",
+          "year": "2003",
+          "url": "https://doi.org/10.1093/qjmed/hcg109",
+          "source": "literature",
+          "passage": "Source summary: Hunter decision rules use specific clonus, agitation, sweating, tremor, hyperreflexia and hypertonia with temperature combinations; a symptom count is inadequate.",
+          "retrieved_at": "2026-11-09",
+          "version": "doi-10.1093-qjmed-hcg109",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-TRAMADOL",
+          "title": "Tramadol prescribing information Serotonin Syndrome Risk",
+          "year": "accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1",
+          "source": "label",
+          "passage": "Source summary: tramadol with serotonergic medicines, including SSRIs such as sertraline, can cause serotonin toxicity; the interaction alone is not a diagnosis.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-54d74939-301b-e603-e063-6394a90a3b03-v1-20260622-sha256:076a488b9b341719",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Clonus type, reflexes, temperature and muscle tone",
+        "Other serotonergic exposures and alternative explanations including infection",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-SEROTONERGIC-REVIEW",
+            "urgency": "urgent",
+            "message": "Serotonergic exposure with concerning recorded findings needs prompt professional review. Hunter findings are incomplete; do not count nonspecific symptoms as diagnostic criteria.",
+            "evidence_ids": [
+              "SRC-HUNTER"
+            ]
+          }
+        ],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "50379103cd9ce23bb2ba63400582fb86aa9198461e79c57c80845f432ad82eae",
+        "evidence_sha256": "363557bd484b93989415709ecdb9e1aa76463acdc5a6403babb3ea6dcfc442cd",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "mechanism": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "mechanism",
+      "request": {
+        "medications": [
+          {
+            "id": "s",
+            "displayName": "Sertraline",
+            "genericName": "sertraline",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "t",
+            "displayName": "Tramadol",
+            "genericName": "tramadol",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-11-01"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed",
+            "severity": "severe",
+            "onset": "2026-11-02"
+          }
+        ],
+        "strategy": "mechanism",
+        "patientContext": {
+          "age": 45,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "present",
+            "diaphoresis": "present",
+            "tremor": "present",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "sertraline",
+        "tramadol"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SERTRALINE-TRAMADOL",
+          "drugs": [
+            "sertraline",
+            "tramadol"
+          ],
+          "summary": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+          "pathway": "additive serotonergic effects",
+          "evidence_ids": [
+            "SRC-TRAMADOL"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [
+        {
+          "id": "H1",
+          "description": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+          "steps": [
+            {
+              "id": "H1-C1",
+              "text": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+              "relation_id": "REL-SERTRALINE-TRAMADOL",
+              "drugs": [
+                "sertraline",
+                "tramadol"
+              ],
+              "evidence_ids": [
+                "SRC-TRAMADOL"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+              "relation_id": null,
+              "drugs": [
+                "sertraline",
+                "tramadol"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_context": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "limiting_context": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2026-09-01",
+          "kind": "medication_start",
+          "description": "Sertraline"
+        },
+        {
+          "date": "2026-11-01",
+          "kind": "medication_change",
+          "description": "Tramadol"
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "symptom_onset",
+          "description": "Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed"
+        }
+      ],
+      "hypotheses": [],
+      "evidence": [
+        {
+          "id": "SRC-HUNTER",
+          "title": "The Hunter Serotonin Toxicity Criteria Dunkley et al",
+          "year": "2003",
+          "url": "https://doi.org/10.1093/qjmed/hcg109",
+          "source": "literature",
+          "passage": "Source summary: Hunter decision rules use specific clonus, agitation, sweating, tremor, hyperreflexia and hypertonia with temperature combinations; a symptom count is inadequate.",
+          "retrieved_at": "2026-11-09",
+          "version": "doi-10.1093-qjmed-hcg109",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-TRAMADOL",
+          "title": "Tramadol prescribing information Serotonin Syndrome Risk",
+          "year": "accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1",
+          "source": "label",
+          "passage": "Source summary: tramadol with serotonergic medicines, including SSRIs such as sertraline, can cause serotonin toxicity; the interaction alone is not a diagnosis.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-54d74939-301b-e603-e063-6394a90a3b03-v1-20260622-sha256:076a488b9b341719",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Clonus type, reflexes, temperature and muscle tone",
+        "Other serotonergic exposures and alternative explanations including infection",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-SEROTONERGIC-REVIEW",
+            "urgency": "urgent",
+            "message": "Serotonergic exposure with concerning recorded findings needs prompt professional review. Hunter findings are incomplete; do not count nonspecific symptoms as diagnostic criteria.",
+            "evidence_ids": [
+              "SRC-HUNTER"
+            ]
+          }
+        ],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "9eeced1a619107468c49487f28a681cec107deecb23cd39890ef398f80589aa3",
+        "evidence_sha256": "363557bd484b93989415709ecdb9e1aa76463acdc5a6403babb3ea6dcfc442cd",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [],
+      "tree_edges": []
+    },
+    "hypothesis": {
+      "schema_version": "2.0",
+      "status": "complete",
+      "strategy": "hypothesis",
+      "request": {
+        "medications": [
+          {
+            "id": "s",
+            "displayName": "Sertraline",
+            "genericName": "sertraline",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": "2026-09-01",
+            "changeDate": null
+          },
+          {
+            "id": "t",
+            "displayName": "Tramadol",
+            "genericName": "tramadol",
+            "dose": null,
+            "frequency": null,
+            "isHerb": false,
+            "startDate": null,
+            "changeDate": "2026-11-01"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed",
+            "severity": "severe",
+            "onset": "2026-11-02"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 45,
+          "sex": "F",
+          "renalImpairment": "unknown",
+          "hepaticImpairment": "unknown",
+          "pregnant": null,
+          "recentLabs": [],
+          "observedFindings": {
+            "spontaneousClonus": "unknown",
+            "inducibleClonus": "unknown",
+            "ocularClonus": "unknown",
+            "agitation": "present",
+            "diaphoresis": "present",
+            "tremor": "present",
+            "hyperreflexia": "unknown",
+            "hypertonia": "unknown",
+            "activeBleeding": "unknown",
+            "majorBleeding": "unknown",
+            "chestPain": "unknown",
+            "fainting": "unknown",
+            "seizure": "unknown",
+            "severeConfusion": "unknown",
+            "temperatureC": null
+          }
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "normalized_medications": [
+        "sertraline",
+        "tramadol"
+      ],
+      "unresolved_medications": [],
+      "pairs_checked": 1,
+      "interactions": [
+        {
+          "relation_id": "REL-SERTRALINE-TRAMADOL",
+          "drugs": [
+            "sertraline",
+            "tramadol"
+          ],
+          "summary": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+          "pathway": "additive serotonergic effects",
+          "evidence_ids": [
+            "SRC-TRAMADOL"
+          ],
+          "support": "documented"
+        }
+      ],
+      "interaction_context": null,
+      "mechanism_chains": [],
+      "timeline": [
+        {
+          "date": "2026-09-01",
+          "kind": "medication_start",
+          "description": "Sertraline"
+        },
+        {
+          "date": "2026-11-01",
+          "kind": "medication_change",
+          "description": "Tramadol"
+        },
+        {
+          "date": "2026-11-02",
+          "kind": "symptom_onset",
+          "description": "Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed"
+        }
+      ],
+      "hypotheses": [
+        {
+          "id": "H1",
+          "description": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+          "claims": [
+            {
+              "id": "H1-C1",
+              "text": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+              "relation_id": "REL-SERTRALINE-TRAMADOL",
+              "drugs": [
+                "sertraline",
+                "tramadol"
+              ],
+              "evidence_ids": [
+                "SRC-TRAMADOL"
+              ],
+              "support": "documented",
+              "verification_note": "Canonical curated relation substituted for generated text. This verifies the drug relation, not patient causality or the surrounding narrative."
+            },
+            {
+              "id": "H1-C2",
+              "text": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+              "relation_id": null,
+              "drugs": [
+                "sertraline",
+                "tramadol"
+              ],
+              "evidence_ids": [],
+              "support": "insufficient_support",
+              "verification_note": "No traceable supporting source for this claim."
+            }
+          ],
+          "supporting_evidence": [
+            "The medication pair has a source-linked interaction record; the synthetic timeline warrants assessment."
+          ],
+          "conflicting_evidence": [
+            "The case does not prove that the interaction caused the symptoms."
+          ],
+          "support": "indirect",
+          "narrative_status": "preloaded_illustration"
+        },
+        {
+          "id": "H2",
+          "description": "A non-drug condition or another unrecorded exposure remains possible.",
+          "claims": [],
+          "supporting_evidence": [],
+          "conflicting_evidence": [
+            "A full clinical history and examination are missing."
+          ],
+          "support": "insufficient_support",
+          "narrative_status": "preloaded_illustration"
+        }
+      ],
+      "evidence": [
+        {
+          "id": "SRC-HUNTER",
+          "title": "The Hunter Serotonin Toxicity Criteria Dunkley et al",
+          "year": "2003",
+          "url": "https://doi.org/10.1093/qjmed/hcg109",
+          "source": "literature",
+          "passage": "Source summary: Hunter decision rules use specific clonus, agitation, sweating, tremor, hyperreflexia and hypertonia with temperature combinations; a symptom count is inadequate.",
+          "retrieved_at": "2026-11-09",
+          "version": "doi-10.1093-qjmed-hcg109",
+          "identity_status": "curated"
+        },
+        {
+          "id": "SRC-TRAMADOL",
+          "title": "Tramadol prescribing information Serotonin Syndrome Risk",
+          "year": "accessed 2026",
+          "url": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=54d74939-301b-e603-e063-6394a90a3b03&version=1",
+          "source": "label",
+          "passage": "Source summary: tramadol with serotonergic medicines, including SSRIs such as sertraline, can cause serotonin toxicity; the interaction alone is not a diagnosis.",
+          "retrieved_at": "2026-11-09",
+          "version": "SPL-54d74939-301b-e603-e063-6394a90a3b03-v1-20260622-sha256:076a488b9b341719",
+          "identity_status": "curated"
+        }
+      ],
+      "assessment": "possible",
+      "missing_information": [
+        "Clonus type, reflexes, temperature and muscle tone",
+        "Other serotonergic exposures and alternative explanations including infection",
+        "Some medication doses, frequencies or administration context are not recorded.",
+        "Relevant measured laboratory results are not recorded; no INR, glucose or drug concentration has been inferred.",
+        "Clonus type, reflexes, muscle tone, temperature and other Hunter findings need explicit assessment."
+      ],
+      "safety": {
+        "urgency": "urgent",
+        "message": "Professional assessment is required for the recorded red flags.",
+        "warnings": [
+          {
+            "rule_id": "SAFETY-SEROTONERGIC-REVIEW",
+            "urgency": "urgent",
+            "message": "Serotonergic exposure with concerning recorded findings needs prompt professional review. Hunter findings are incomplete; do not count nonspecific symptoms as diagnostic criteria.",
+            "evidence_ids": [
+              "SRC-HUNTER"
+            ]
+          }
+        ],
+        "hunter_status": "not_assessable",
+        "independently_validated": false
+      },
+      "supplementary_concerns": [],
+      "recommendation": "Discuss possible medication-related causes, missing findings and relevant measurements with a clinician or pharmacist. Do not change medicines or doses based on this prototype.",
+      "disclaimer": "Synthetic-data research prototype; not a clinical diagnosis, prescribing tool or safety clearance. Generated narrative and prototype rules have no independent clinical validation. Professional assessment is required.",
+      "provenance": {
+        "execution": "illustration",
+        "generated_at": "2026-11-09T00:00:00Z",
+        "provider": "groq",
+        "model": "openai/gpt-oss-120b",
+        "prompt_version": "mode-specific-2.1.0",
+        "corpus_version": "2026-11-10.1",
+        "rules_version": "2026-11-09.1",
+        "app_version": "2.1.1",
+        "input_sha256": "774ee8b0042344fdaa7032ba8937ce65eb5cf1f3967446e72693d0506ae1a926",
+        "evidence_sha256": "363557bd484b93989415709ecdb9e1aa76463acdc5a6403babb3ea6dcfc442cd",
+        "provider_attempts": 0
+      },
+      "warnings": [
+        "Preloaded synthetic teaching illustration. No model call was made; this is not an experimental output.",
+        "Free-text symptoms are not automatically converted into observed red flags. Record structured findings; seek professional review for concerning symptoms even if no rule fires."
+      ],
+      "tree_nodes": [
+        {
+          "id": "patient-root",
+          "type": "patientNode",
+          "data": {
+            "label": "Synthetic case"
+          },
+          "position": {
+            "x": 0,
+            "y": 0
+          }
+        },
+        {
+          "id": "H1",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+            "support": "indirect",
+            "color": "#fbbf24",
+            "status": "indirect"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 160
+          }
+        },
+        {
+          "id": "H1-C1",
+          "type": "mechanismNode",
+          "data": {
+            "label": "Tramadol with sertraline can increase serotonergic toxicity risk. A medication pair or nonspecific symptoms alone do not establish serotonin toxicity.",
+            "support": "documented",
+            "evidence_ids": [
+              "SRC-TRAMADOL"
+            ],
+            "color": "#34d399"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 420
+          }
+        },
+        {
+          "id": "H1-C2",
+          "type": "mechanismNode",
+          "data": {
+            "label": "Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+            "support": "insufficient_support",
+            "evidence_ids": [],
+            "color": "#94a3b8"
+          },
+          "position": {
+            "x": -150.0,
+            "y": 680
+          }
+        },
+        {
+          "id": "H2",
+          "type": "hypothesisNode",
+          "data": {
+            "label": "A non-drug condition or another unrecorded exposure remains possible.",
+            "support": "insufficient_support",
+            "color": "#94a3b8",
+            "status": "insufficient_support"
+          },
+          "position": {
+            "x": 150.0,
+            "y": 160
+          }
+        }
+      ],
+      "tree_edges": [
+        {
+          "id": "root-H1",
+          "source": "patient-root",
+          "target": "H1"
+        },
+        {
+          "id": "edge-H1-C1",
+          "source": "H1",
+          "target": "H1-C1"
+        },
+        {
+          "id": "edge-H1-C2",
+          "source": "H1-C1",
+          "target": "H1-C2"
+        },
+        {
+          "id": "root-H2",
+          "source": "patient-root",
+          "target": "H2"
+        }
+      ]
+    }
+  }
+}

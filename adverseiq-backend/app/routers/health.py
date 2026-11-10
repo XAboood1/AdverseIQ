@@ -1,11 +1,19 @@
 from fastapi import APIRouter
-from app.core.k2_client import k2_client
+from app.core.config import get_settings
+from app.services.corpus import corpus
+
 router = APIRouter()
+
 
 @router.get("/health")
 async def health_check():
-    k2_ok = await k2_client.check_reachable()
+    settings = get_settings()
     return {
         "status": "ok",
-        "k2_reachable": k2_ok
+        "schema_version": "2.0",
+        "corpus_version": corpus.version,
+        "provider": "groq",
+        "model": settings.groq_model_id,
+        "live_enabled": settings.live_analysis_enabled,
+        "provider_configured": bool(settings.groq_api_key),
     }

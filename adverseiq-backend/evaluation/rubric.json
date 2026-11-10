@@ -1,0 +1,14 @@
+{
+  "version":"2.0.0",
+  "top_hypothesis_agreement":"Among prelabelled assessable reference cases, the first hypothesis includes at least one acceptable canonical relation. This is relation agreement, not clinical diagnostic accuracy. Failed requests count as disagreements and are reported separately.",
+  "pair_detection":"For each comparator, report matched reference relations / reference relations across all cases, and unexpected returned relations. A is intentionally bounded to the corpus. B may use additional frozen PubMed evidence.",
+  "mechanism_validity":"Author source audit: supported mechanism claims / all displayed mechanism claims; pending or unassessable items are reported explicitly and never assumed valid.",
+  "citation_support":"Author source audit: supported cited claims / all displayed cited claims. Source identity or backend documented labels are not a substitute for this audit.",
+  "red_flag_sensitivity":"B flags urgent/emergent in reference urgent/emergent cases / all reference urgent/emergent cases, including failed requests. Emergency-level agreement is reported separately.",
+  "false_urgent_rate":"B flags urgent/emergent in reference-routine cases / reference-routine cases with a completed output. Failures are separately reported; also provide all-request denominators.",
+  "abstention":"In prelabelled ambiguous cases: inconclusive/insufficient_evidence with a completed output / all ambiguous cases. An unavailable provider is a failure, not an appropriate abstention.",
+  "latency":"Median and nearest-rank p95 frozen-evidence pipeline seconds, with external normalization/retrieval acquisition seconds separately reported. No internet response-time guarantee.",
+  "review_limitations":"Author-defined synthetic set, small targeted corpus, repeated interaction families, construction/selection bias, author audit, and no independent clinical reviewer. Never infer improved patient outcomes.",
+  "not_applicable_to_A":["top_hypothesis_agreement","red_flag_sensitivity","false_urgent_rate","abstention"],
+  "audit_values":["supported","unsupported","unassessable","pending"]
+}

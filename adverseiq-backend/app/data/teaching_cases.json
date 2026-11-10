@@ -1,0 +1,23 @@
+{
+  "warfarin": {
+    "title": "Bleeding symptoms after fluconazole was added",
+    "request": {"medications":[{"id":"w","displayName":"Warfarin","genericName":"warfarin","startDate":"2026-09-01"},{"id":"f","displayName":"Fluconazole","genericName":"fluconazole","changeDate":"2026-10-30"}],"symptoms":[{"id":"s1","description":"New bruising and prolonged minor bleeding","severity":"moderate","onset":"2026-11-03"}],"strategy":"rapid","patientContext":{"age":72,"sex":"F","observedFindings":{"activeBleeding":"present","majorBleeding":"absent"}},"recentlyAdded":"fluconazole","syntheticAcknowledged":true},
+    "relation_id":"REL-WARFARIN-FLUCONAZOLE",
+    "description":"Possible increased anticoagulant effect associated with the medication combination; an INR and clinical bleeding assessment are needed.",
+    "missing":["Measured INR and bleeding severity","Other medicines, supplements and alternative causes of bruising"]
+  },
+  "stjohnswort": {
+    "title":"Supplement history and ciclosporin exposure",
+    "request":{"medications":[{"id":"c","displayName":"Ciclosporin","genericName":"ciclosporin","startDate":"2026-08-01"},{"id":"j","displayName":"St. John's Wort","genericName":"st. john's wort","isHerb":true,"startDate":"2026-10-15"}],"symptoms":[{"id":"s1","description":"New fatigue after starting a supplement; ciclosporin level not measured","severity":"mild","onset":"2026-10-29"}],"strategy":"mechanism","patientContext":{"age":58,"sex":"M"},"recentlyAdded":"st. john's wort","syntheticAcknowledged":true},
+    "relation_id":"REL-SJW-CICLOSPORIN",
+    "description":"Possible reduced ciclosporin exposure. Fatigue is nonspecific and neither establishes transplant rejection nor demonstrates a drug concentration change.",
+    "missing":["Ciclosporin concentration and renal function","Transplant history, supplement formulation, adherence and alternative causes of fatigue"]
+  },
+  "serotonin": {
+    "title":"Suspected serotonergic toxicity needing assessment",
+    "request":{"medications":[{"id":"s","displayName":"Sertraline","genericName":"sertraline","startDate":"2026-09-01"},{"id":"t","displayName":"Tramadol","genericName":"tramadol","changeDate":"2026-11-01"}],"symptoms":[{"id":"s1","description":"Agitation, sweating and tremor after a new analgesic; reflexes and clonus have not been assessed","severity":"severe","onset":"2026-11-02"}],"strategy":"hypothesis","patientContext":{"age":45,"sex":"F","observedFindings":{"agitation":"present","diaphoresis":"present","tremor":"present"}},"recentlyAdded":"tramadol","syntheticAcknowledged":true},
+    "relation_id":"REL-SERTRALINE-TRAMADOL",
+    "description":"Possible serotonin toxicity requiring prompt professional assessment. Recorded findings are insufficient to evaluate a Hunter decision-rule combination.",
+    "missing":["Clonus type, reflexes, temperature and muscle tone","Other serotonergic exposures and alternative explanations including infection"]
+  }
+}

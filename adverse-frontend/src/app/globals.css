@@ -3,7 +3,6 @@
 @tailwind utilities;
 
 /* ===== Google Fonts Import ===== */
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Inter:wght@400;500;600&display=swap');
 
 @layer utilities {
   .text-balance {
@@ -14,12 +13,12 @@
 /* ===== Premium Dark Biotech Theme ===== */
 @layer base {
   :root {
-    --background: #060B12;
-    --foreground: #F8FAFC;
-    --font-inter: 'Inter', sans-serif;
-    --font-plus-jakarta: 'Plus Jakarta Sans', sans-serif;
-    --card: #0B1120;
-    --card-foreground: #F8FAFC;
+    --background: #060b12;
+    --foreground: #f8fafc;
+    --font-inter: var(--font-geist), system-ui, sans-serif;
+    --font-plus-jakarta: var(--font-geist), system-ui, sans-serif;
+    --card: #0b1120;
+    --card-foreground: #f8fafc;
     --border: rgba(255, 255, 255, 0.08);
   }
 
@@ -52,31 +51,38 @@ body {
 
 /* Background ambient glow orbs */
 body::before {
-  content: '';
+  content: "";
   position: fixed;
   top: -20vh;
   left: -20vw;
   width: 70vw;
   height: 70vh;
-  background: radial-gradient(circle, rgba(14, 165, 233, 0.07) 0%, transparent 60%);
+  background: radial-gradient(
+    circle,
+    rgba(14, 165, 233, 0.07) 0%,
+    transparent 60%
+  );
   z-index: -1;
   pointer-events: none;
 }
 
 body::after {
-  content: '';
+  content: "";
   position: fixed;
   bottom: 10vh;
   right: -20vw;
   width: 60vw;
   height: 60vh;
-  background: radial-gradient(circle, rgba(142, 45, 226, 0.05) 0%, transparent 60%);
+  background: radial-gradient(
+    circle,
+    rgba(142, 45, 226, 0.05) 0%,
+    transparent 60%
+  );
   z-index: -1;
   pointer-events: none;
 }
 
 @layer components {
-
   /* ===== Premium Glass Card System ===== */
   .glow-card {
     @apply relative rounded-2xl border border-white/10 backdrop-blur-xl overflow-hidden transition-all duration-300;
@@ -91,7 +97,7 @@ body::after {
 
   /* Radial glow from top of card */
   .glow-card::before {
-    content: '';
+    content: "";
     position: absolute;
     top: -50%;
     left: -10%;
@@ -110,23 +116,43 @@ body::after {
 
   /* Glow color variants */
   .glow-cyan::before {
-    background: radial-gradient(circle, #00d2ff 0%, #3a7bd5 40%, transparent 70%);
+    background: radial-gradient(
+      circle,
+      #00d2ff 0%,
+      #3a7bd5 40%,
+      transparent 70%
+    );
   }
 
   .glow-purple::before {
-    background: radial-gradient(circle, #8e2de2 0%, #4a00e0 40%, transparent 70%);
+    background: radial-gradient(
+      circle,
+      #8e2de2 0%,
+      #4a00e0 40%,
+      transparent 70%
+    );
   }
 
   .glow-emerald::before {
-    background: radial-gradient(circle, #11998e 0%, #38ef7d 40%, transparent 70%);
+    background: radial-gradient(
+      circle,
+      #11998e 0%,
+      #38ef7d 40%,
+      transparent 70%
+    );
   }
 
   .glow-amber::before {
-    background: radial-gradient(circle, #f12711 0%, #f5af19 40%, transparent 70%);
+    background: radial-gradient(
+      circle,
+      #f12711 0%,
+      #f5af19 40%,
+      transparent 70%
+    );
   }
 
   /* Card children stay above glow */
-  .glow-card>* {
+  .glow-card > * {
     position: relative;
     z-index: 1;
   }
@@ -161,12 +187,12 @@ body::after {
   }
 
   .text-gradient-cyan {
-    background-image: linear-gradient(135deg, #F8FAFC, #94A3B8);
+    background-image: linear-gradient(135deg, #f8fafc, #94a3b8);
     /* Muted white to slate */
   }
 
   .text-gradient-emerald {
-    background-image: linear-gradient(135deg, #5EEAD4, #0D9488);
+    background-image: linear-gradient(135deg, #5eead4, #0d9488);
     /* Muted teal */
   }
 

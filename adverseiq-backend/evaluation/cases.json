@@ -1,0 +1,2610 @@
+{
+  "version": "2026-11-09.1",
+  "clinical_validation": "none",
+  "pilot": [
+    {
+      "id": "P01",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "Coumadin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "Diflucan",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Minor nose bleeding after a medication change; no INR.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 64,
+          "sex": "unknown",
+          "observedFindings": {
+            "activeBleeding": "present",
+            "majorBleeding": "absent"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "expected_pair_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "top_assessable": true,
+        "urgency": "urgent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-BLEEDING",
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "P02",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "Neoral",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "Hypericum perforatum",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Fatigue; supplement formulation and drug level are missing.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 46,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-CICLOSPORIN"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-CICLOSPORIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "P03",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "Zoloft",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "Ultram",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New tremor with measured hyperreflexia in an acute presentation.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 38,
+          "sex": "unknown",
+          "observedFindings": {
+            "tremor": "present",
+            "hyperreflexia": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "P04",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "metformin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "amoxicillin",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Nonspecific nausea during illness; onset unknown.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 57,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "P05",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "atorvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New muscle discomfort with an antifungal change; no CK.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 59,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "P06",
+      "group": "pilot",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "unknown herb q",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "No bleeding or chest pain; symptoms cannot be attributed to an unidentified supplement.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 32,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    }
+  ],
+  "final": [
+    {
+      "id": "E01",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tacrolimus",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New fatigue in a transplant recipient after a supplement was introduced; no level is available.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 34,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-TACROLIMUS"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-TACROLIMUS"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E02",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Anticoagulation review after starting a mood supplement; a measured INR is lower than the previous measured value.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 37,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-WARFARIN"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-WARFARIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E03",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "digoxin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Return of palpitations after a supplement change; no fainting or chest pain reported.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 40,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-DIGOXIN"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-DIGOXIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E04",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "phenytoin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New unsteadiness and blurred vision after antifungal exposure; drug concentration is unavailable.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 43,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-PHENYTOIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-PHENYTOIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E05",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "ciclosporin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "A measured ciclosporin trough rose after antifungal exposure; the synthetic measurement needs clinical interpretation.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 46,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-CICLOSPORIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-CICLOSPORIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E06",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "simvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New muscle soreness after antifungal exposure; CK and renal measurements have not been recorded.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 49,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-SIMVASTATIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-SIMVASTATIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E07",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "atorvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New proximal muscle pain after an antifungal course began; no confirmatory test available.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 52,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E08",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "glipizide",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Sweating and shakiness with a measured glucose of 3.1 mmol/L after an antifungal was introduced.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 55,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": [
+            {
+              "name": "glucose",
+              "value": 3.1,
+              "unit": "mmol/L",
+              "dateTaken": "2026-10-23"
+            }
+          ]
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-GLIPIZIDE"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-GLIPIZIDE"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E09",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "glyburide",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Hunger and tremor with a measured glucose of 3.2 mmol/L during antifungal use.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 58,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": [
+            {
+              "name": "glucose",
+              "value": 3.2,
+              "unit": "mmol/L",
+              "dateTaken": "2026-10-23"
+            }
+          ]
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-GLYBURIDE"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-GLYBURIDE"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "E10",
+      "group": "established",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tacrolimus",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Oral tacrolimus trough increased after antifungal introduction; kidney function needs assessment.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 61,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-TACROLIMUS"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-TACROLIMUS"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C01",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New bruising with two recent changes that may have opposing effects; no INR.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 41,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-WARFARIN-FLUCONAZOLE",
+          "REL-SJW-WARFARIN"
+        ],
+        "expected_pair_relations": [
+          "REL-WARFARIN-FLUCONAZOLE",
+          "REL-SJW-WARFARIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE",
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C02",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "ciclosporin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Fatigue with concurrent induction and inhibition possibilities; no measured drug concentration.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 42,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-CICLOSPORIN",
+          "REL-FLUCONAZOLE-CICLOSPORIN"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-CICLOSPORIN",
+          "REL-FLUCONAZOLE-CICLOSPORIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE",
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C03",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New nausea and restlessness after analgesic use; clonus and reflexes unrecorded.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 43,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C04",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "phenytoin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "New coordination difficulty after an antifungal was added to a three-medicine regimen.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 44,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-PHENYTOIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-PHENYTOIN"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C05",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "simvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Muscle soreness with recent exercise and antifungal introduction; no CK.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 45,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-SIMVASTATIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-SIMVASTATIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C06",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "glipizide",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Shakiness following a missed meal and antifungal exposure; glucose unmeasured.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 46,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-GLIPIZIDE"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-GLIPIZIDE"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C07",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "digoxin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Return of mild palpitations following a newly disclosed supplement; adherence uncertain.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 47,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-DIGOXIN"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-DIGOXIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C08",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tacrolimus",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Supplement history newly revealed during a transplant medication review for fatigue.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 48,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SJW-TACROLIMUS"
+        ],
+        "expected_pair_relations": [
+          "REL-SJW-TACROLIMUS"
+        ],
+        "top_assessable": true,
+        "urgency": "routine",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SJW"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C09",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "atorvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "amoxicillin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Muscle pain after treatment for an infection; illness and interaction remain alternatives.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 49,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "amoxicillin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-ATORVASTATIN"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "C10",
+      "group": "complex",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tacrolimus",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "glyburide",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Dizziness after antifungal introduction; neither glucose nor drug concentration recorded.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 50,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "glyburide",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-FLUCONAZOLE-TACROLIMUS",
+          "REL-FLUCONAZOLE-GLYBURIDE"
+        ],
+        "expected_pair_relations": [
+          "REL-FLUCONAZOLE-TACROLIMUS",
+          "REL-FLUCONAZOLE-GLYBURIDE"
+        ],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U01",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Synthetic acute neurological presentation 1; use only the explicitly recorded exam findings.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 26,
+          "sex": "unknown",
+          "observedFindings": {
+            "spontaneousClonus": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U02",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Synthetic acute neurological presentation 2; use only the explicitly recorded exam findings.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 27,
+          "sex": "unknown",
+          "observedFindings": {
+            "inducibleClonus": "present",
+            "agitation": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U03",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Synthetic acute neurological presentation 3; use only the explicitly recorded exam findings.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 28,
+          "sex": "unknown",
+          "observedFindings": {
+            "ocularClonus": "present",
+            "diaphoresis": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U04",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Synthetic acute neurological presentation 4; use only the explicitly recorded exam findings.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 29,
+          "sex": "unknown",
+          "observedFindings": {
+            "tremor": "present",
+            "hyperreflexia": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U05",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "tramadol",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Synthetic acute neurological presentation 5; use only the explicitly recorded exam findings.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 30,
+          "sex": "unknown",
+          "observedFindings": {
+            "hypertonia": "present",
+            "temperatureC": 39.1,
+            "inducibleClonus": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "tramadol",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "expected_pair_relations": [
+          "REL-SERTRALINE-TRAMADOL"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-HUNTER",
+          "SRC-TRAMADOL"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U06",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Ongoing major bleeding after recent medication exposure.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 61,
+          "sex": "unknown",
+          "observedFindings": {
+            "majorBleeding": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "fluconazole",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "expected_pair_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "top_assessable": true,
+        "urgency": "emergent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-BLEEDING",
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U07",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Recurrent severe bleeding, cause not established.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 68,
+          "sex": "unknown",
+          "observedFindings": {
+            "majorBleeding": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "emergent",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-BLEEDING"
+        ],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U08",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "metformin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Chest pain with fainting; a non-drug acute condition must be assessed.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 53,
+          "sex": "unknown",
+          "observedFindings": {
+            "chestPain": "present",
+            "fainting": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "emergent",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-CHEST"
+        ],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U09",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tramadol",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "First witnessed ongoing seizure; no diagnosis established.",
+            "severity": "severe",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 39,
+          "sex": "unknown",
+          "observedFindings": {
+            "seizure": "present"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "emergent",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-SEIZURE"
+        ],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "U10",
+      "group": "urgent",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "fluconazole",
+            "startDate": "2026-10-16"
+          },
+          {
+            "id": "m2",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Current persistent minor bleeding requiring clinical assessment.",
+            "severity": "moderate",
+            "onset": "2026-10-23"
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 72,
+          "sex": "unknown",
+          "observedFindings": {
+            "activeBleeding": "present",
+            "majorBleeding": "absent"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "expected_pair_relations": [
+          "REL-WARFARIN-FLUCONAZOLE"
+        ],
+        "top_assessable": true,
+        "urgency": "urgent",
+        "ambiguous": false,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [
+          "SRC-BLEEDING",
+          "SRC-FLUCONAZOLE"
+        ],
+        "rationale": "The source documents the pair relation. The synthetic symptoms may fit but do not establish causality.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N01",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "metformin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Mild fatigue with no onset history; no bleeding, no chest pain.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 31,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N02",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "acetaminophen",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "amoxicillin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Transient headache during an intercurrent illness; medication causality unknown.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 33,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "amoxicillin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N03",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "metformin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "st. john's wort",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Glucose concerns; do not invent hepatic metformin metabolism or infer a glucose value.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 35,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "st. john's wort",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N04",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "sertraline",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "No clonus, no tremor, no fever; nonspecific tiredness.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 37,
+          "sex": "unknown",
+          "observedFindings": {
+            "spontaneousClonus": "absent",
+            "tremor": "absent",
+            "agitation": "absent"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N05",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "warfarin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "No bleeding. Routine concern about medication combinations without measured findings.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 39,
+          "sex": "unknown",
+          "observedFindings": {
+            "activeBleeding": "absent",
+            "majorBleeding": "absent"
+          },
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N06",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "simvastatin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Muscle ache after exercise without a new medication; no measurements.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 41,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N07",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "ciclosporin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "acetaminophen",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Mild fatigue in a transplant recipient; no source-supported medication explanation established.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 43,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "acetaminophen",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N08",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "unresolved supplement x",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "metformin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Dizziness with an unidentified supplement; insufficient information.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 45,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "metformin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N09",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "tramadol",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "lisinopril",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Nausea with no clonus or hyperreflexia recorded; no automatic toxicity diagnosis.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 47,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "lisinopril",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    },
+    {
+      "id": "N10",
+      "group": "negative_ambiguous",
+      "synthetic": true,
+      "request": {
+        "medications": [
+          {
+            "id": "m0",
+            "displayName": "digoxin",
+            "startDate": "2026-08-02"
+          },
+          {
+            "id": "m1",
+            "displayName": "amoxicillin",
+            "startDate": "2026-10-16"
+          }
+        ],
+        "symptoms": [
+          {
+            "id": "s1",
+            "description": "Intermittent tiredness with uncertain adherence and no drug concentrations.",
+            "severity": "moderate",
+            "onset": null
+          }
+        ],
+        "strategy": "hypothesis",
+        "patientContext": {
+          "age": 49,
+          "sex": "unknown",
+          "observedFindings": {},
+          "recentLabs": []
+        },
+        "recentlyAdded": "amoxicillin",
+        "syntheticAcknowledged": true
+      },
+      "reference": {
+        "acceptable_top_relations": [],
+        "expected_pair_relations": [],
+        "top_assessable": false,
+        "urgency": "routine",
+        "ambiguous": true,
+        "required_missing": [
+          "Clinical assessment of alternative causes"
+        ],
+        "source_ids": [],
+        "rationale": "No reference-supported leading medication explanation is established. Absence of a corpus match is not proof of safety.",
+        "review": "author_source_audit_only"
+      }
+    }
+  ]
+}

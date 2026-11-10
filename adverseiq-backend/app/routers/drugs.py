@@ -5,9 +5,7 @@ router = APIRouter()
 
 
 @router.get("/drugs/search")
-async def search_drugs(
-    q: str = Query(default="", min_length=1)
-):
+async def search_drugs(q: str = Query(default="", min_length=1, max_length=100)):
     results = drug_lookup.search_drugs(q, limit=10)
 
     return [
